@@ -544,7 +544,7 @@
 # translit = gāvāta koṇī mele, tara tī ghaṁṭā vājaviṇyāta yeī.
 1	गावात	गाव	NOUN	_	Case=Loc|Gender=Masc|Number=Sing	3	obl	_	LTranslit=gāva|Translit=gāvāta
 2	कोणी	कोण	PRON	_	Case=Erg|PronType=Ind	3	nsubj	_	LTranslit=koṇa|Translit=koṇī
-3	मेले	मेरणे	VERB	_	Aspect=Perf|Gender=Neut|Mood=Ind|Number=Sing|Person=3|VerbForm=Fin	0	root	_	LTranslit=meraṇe|SpaceAfter=No|Translit=mele
+3	मेले	मरणे	VERB	_	Aspect=Perf|Gender=Neut|Mood=Ind|Number=Sing|Person=3|VerbForm=Fin	0	root	_	LTranslit=maraṇe|SpaceAfter=No|Translit=mele
 4	,	,	PUNCT	_	_	8	punct	_	LTranslit=,|Translit=,
 5	तर	तर	SCONJ	_	_	8	mark	_	LTranslit=tara|Translit=tara
 6	ती	तो	DET	_	Deixis=Remt|Gender=Fem|Number=Sing|PronType=Dem	7	det	_	LTranslit=to|Translit=tī
