@@ -1869,7 +1869,7 @@
 8	कोसां	कोस	NOUN	_	Case=Abs|Gender=Masc|Number=Plur	10	obl	_	LTranslit=kosa|Translit=kosāṁ
 9	वर	वरती	ADP	_	_	8	case	_	LTranslit=varatī|Translit=vara
 10	बसून	बसणे	VERB	_	Aspect=Perf|VerbForm=Conv	2	parataxis	_	LTranslit=basaṇe|Translit=basūna
-11	राहा	राहाणे	VERB	_	Mood=Imp|Person=2|VerbForm=Fin	10	compound:svc	_	LTranslit=rāhāṇe|SpaceAfter=No|Translit=rāhā
+11	राहा	रहाणे	VERB	_	Mood=Imp|Person=2|VerbForm=Fin	10	compound:svc	_	LTranslit=rahāṇe|SpaceAfter=No|Translit=rāhā
 12	.	.	PUNCT	_	_	10	punct	_	LTranslit=.|Translit=.
 
 # sent_id = 160
@@ -3509,7 +3509,7 @@
 3-4	गादीवर	_	_	_	_	_	_	_	Translit=gādīvara
 3	गादी	गादी	NOUN	_	Case=Abs|Gender=Fem|Number=Sing	5	obl	_	LTranslit=gādī|Translit=gādī
 4	वर	वर	ADP	_	_	3	case	_	LTranslit=vara|Translit=vara
-5	बसविले	बसविले	VERB	_	Aspect=Perf|Gender=Neut|Mood=Ind|Number=Sing|Person=3|VerbForm=Fin|Voice=Cau	0	root	_	LTranslit=basavile|SpaceAfter=No|Translit=basavile
+5	बसविले	बसवणे	VERB	_	Aspect=Perf|Gender=Neut|Mood=Ind|Number=Sing|Person=3|VerbForm=Fin|Voice=Cau	0	root	_	LTranslit=basavaṇe|SpaceAfter=No|Translit=basavile
 6	.	.	PUNCT	_	_	5	punct	_	LTranslit=.|Translit=.
 
 # sent_id = 293

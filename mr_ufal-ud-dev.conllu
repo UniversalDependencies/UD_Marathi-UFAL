@@ -426,7 +426,7 @@
 4	आपापल्या	आपण	PRON	_	PronType=Prs	5	nmod:poss	_	LTranslit=āpaṇa|Translit=āpāpalyā
 5	झोपड्यांत	झोपडी	NOUN	_	Case=Loc|Gender=Fem|Number=Plur	6	obl	_	LTranslit=jhopaḍī|Translit=jhopaḍyāṁta
 6	बसून	बसणे	VERB	_	Aspect=Perf|VerbForm=Conv	0	root	_	LTranslit=basaṇe|Translit=basūna
-7	राहा	राहा	VERB	_	Mood=Imp|Number=Plur|Person=3|VerbForm=Fin	6	compound:svc	_	LTranslit=rāhā|SpaceAfter=No|Translit=rāhā
+7	राहा	रहाणे	VERB	_	Mood=Imp|Number=Plur|Person=3|VerbForm=Fin	6	compound:svc	_	LTranslit=rahāṇe|SpaceAfter=No|Translit=rāhā
 8	.	.	PUNCT	_	_	6	punct	_	LTranslit=.|Translit=.
 
 # sent_id = 473

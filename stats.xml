@@ -10,7 +10,7 @@
     <dev><sentences>46</sentences><tokens>400</tokens><words>438</words><fused>37</fused></dev>
     <test><sentences>47</sentences><tokens>376</tokens><words>412</words><fused>36</fused></test>
   </size>
-  <lemmas unique="686" /><!-- ., तो, असणे, चा, ,, ", येणे, मी, म्हणणे, !, जाणे, तू, ?, राजपुत्र, राजा -->
+  <lemmas unique="684" /><!-- ., तो, असणे, चा, ,, ", येणे, मी, म्हणणे, !, जाणे, तू, ?, राजपुत्र, राजा -->
   <forms unique="1105" /><!-- ., ,, ", तो, आहे, !, च्या, ?, ची, त्या, ती, म्हणाला, नाही, चे, वर -->
   <fusions unique="230" /><!-- माझी, तुझी, त्याच्या, त्याचे, आपल्या, तिच्या, राजाच्या, कानावर, तुमचा, माझा, अंतरावर, तुझे, त्याची, माझ्या, राजपुत्राची -->
   <!-- Statistics of universal POS tags. The comments show the most frequent lemmas. -->
