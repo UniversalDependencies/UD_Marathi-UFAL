@@ -282,7 +282,7 @@
 12	तलवार	तलवार	NOUN	_	Case=Nom|Gender=Fem|Number=Sing	10	conj	_	LTranslit=talavāra|Translit=talavāra
 13	घेऊन	घेणे	VERB	_	Aspect=Perf|VerbForm=Conv	4	conj	_	LTranslit=gheṇe|Translit=gheūna
 14	तो	तो	PRON	_	Case=Nom|Deixis=Remt|Gender=Masc|Number=Sing|Person=3|PronType=Dem	15	nsubj	_	LTranslit=to|Translit=to
-15	निघाला	निघाला	VERB	_	Aspect=Perf|Gender=Masc|Mood=Ind|Number=Sing|Person=3|VerbForm=Fin	0	root	_	LTranslit=nighālā|SpaceAfter=No|Translit=nighālā
+15	निघाला	निघणे	VERB	_	Aspect=Perf|Gender=Masc|Mood=Ind|Number=Sing|Person=3|VerbForm=Fin	0	root	_	LTranslit=nighaṇe|SpaceAfter=No|Translit=nighālā
 16	.	.	PUNCT	_	_	15	punct	_	LTranslit=.|Translit=.
 
 # sent_id = 21
@@ -379,7 +379,7 @@
 6	आतून	आतून	ADV	_	_	9	advmod	_	LTranslit=ātūna|Translit=ātūna
 7	एक	एक	DET	_	Number=Sing|PronType=Ind	8	det	_	LTranslit=eka|Translit=eka
 8	रत्न	रत्न	NOUN	_	Case=Nom|Gender=Neut|Number=Sing	9	nsubj	_	LTranslit=ratna|Translit=ratna
-9	निघाले	निघाले	VERB	_	Aspect=Perf|Gender=Neut|Mood=Ind|Number=Sing|Person=3|VerbForm=Fin	4	conj	_	LTranslit=nighāle|SpaceAfter=No|Translit=nighāle
+9	निघाले	निघणे	VERB	_	Aspect=Perf|Gender=Neut|Mood=Ind|Number=Sing|Person=3|VerbForm=Fin	4	conj	_	LTranslit=nighaṇe|SpaceAfter=No|Translit=nighāle
 10	.	.	PUNCT	_	_	9	punct	_	LTranslit=.|Translit=.
 
 # sent_id = 31
@@ -417,7 +417,7 @@
 5	पिऊन	पिणे	VERB	_	Aspect=Perf|VerbForm=Conv	2	conj	_	LTranslit=piṇe|Translit=piūna
 6	तो	तो	PRON	_	Case=Nom|Deixis=Remt|Gender=Masc|Number=Sing|Person=3|PronType=Dem	8	nsubj	_	LTranslit=to|Translit=to
 7	पुढे	पुढे	ADV	_	_	8	advmod	_	LTranslit=puḍhe|Translit=puḍhe
-8	निघाला	निघाला	VERB	_	Aspect=Perf|Gender=Masc|Mood=Ind|Number=Sing|Person=3|VerbForm=Fin	0	root	_	LTranslit=nighālā|SpaceAfter=No|Translit=nighālā
+8	निघाला	निघणे	VERB	_	Aspect=Perf|Gender=Masc|Mood=Ind|Number=Sing|Person=3|VerbForm=Fin	0	root	_	LTranslit=nighaṇe|SpaceAfter=No|Translit=nighālā
 9	,	,	PUNCT	_	_	14	punct	_	LTranslit=,|Translit=,
 10	तर	तर	CCONJ	_	_	14	cc	_	LTranslit=tara|Translit=tara
 11	त्याला	तो	PRON	_	Case=Dat|Deixis=Remt|Gender=Masc|Number=Sing|Person=3|PronType=Dem	14	nsubj	_	LTranslit=to|Translit=tyālā
@@ -685,7 +685,7 @@
 3	पुन्हा	पुन्हा	ADV	_	_	6	advmod	_	LTranslit=punhā|Translit=punhā
 4	एक	एक	DET	_	Number=Sing|PronType=Ind	5	det	_	LTranslit=eka|Translit=eka
 5	रत्न	रत्न	NOUN	_	Case=Nom|Gender=Neut|Number=Sing	6	nsubj	_	LTranslit=ratna|Translit=ratna
-6	निघाले	निघाले	VERB	_	Aspect=Perf|Gender=Neut|Mood=Ind|Number=Sing|Person=3|VerbForm=Fin	0	root	_	LTranslit=nighāle|SpaceAfter=No|Translit=nighāle
+6	निघाले	निघणे	VERB	_	Aspect=Perf|Gender=Neut|Mood=Ind|Number=Sing|Person=3|VerbForm=Fin	0	root	_	LTranslit=nighaṇe|SpaceAfter=No|Translit=nighāle
 7	.	.	PUNCT	_	_	6	punct	_	LTranslit=.|Translit=.
 
 # sent_id = 57
@@ -1049,7 +1049,7 @@
 4	दोन	दोन	NUM	_	_	5	nummod	_	LTranslit=dona|Translit=dona
 5	रत्ने	रत्न	NOUN	_	Case=Nom|Gender=Neut|Number=Plur	7	nsubj	_	LTranslit=ratna|Translit=ratne
 6	बाहेर	बाहेर	ADV	_	_	7	advmod	_	LTranslit=bāhera|Translit=bāhera
-7	निघाली	निघाली	VERB	_	Aspect=Perf|Gender=Neut|Mood=Ind|Number=Plur|Person=3|VerbForm=Fin	0	root	_	LTranslit=nighālī|SpaceAfter=No|Translit=nighālī
+7	निघाली	निघणे	VERB	_	Aspect=Perf|Gender=Neut|Mood=Ind|Number=Plur|Person=3|VerbForm=Fin	0	root	_	LTranslit=nighaṇe|SpaceAfter=No|Translit=nighālī
 8	.	.	PUNCT	_	_	7	punct	_	LTranslit=.|Translit=.
 
 # sent_id = 90
@@ -1066,7 +1066,7 @@
 # translit = sarvāṁnā ḍhekara nighālī.
 1	सर्वांना	सर्व	PRON	_	Case=Dat|Number=Plur|PronType=Tot	3	nsubj	_	LTranslit=sarva|Translit=sarvāṁnā
 2	ढेकर	ढेकर	NOUN	_	Case=Acc|Gender=Fem|Number=Sing	3	obj	_	LTranslit=ḍhekara|Translit=ḍhekara
-3	निघाली	निघाली	VERB	_	Aspect=Perf|Gender=Fem|Mood=Ind|Number=Sing|Person=3|VerbForm=Fin	0	root	_	LTranslit=nighālī|SpaceAfter=No|Translit=nighālī
+3	निघाली	निघणे	VERB	_	Aspect=Perf|Gender=Fem|Mood=Ind|Number=Sing|Person=3|VerbForm=Fin	0	root	_	LTranslit=nighaṇe|SpaceAfter=No|Translit=nighālī
 4	.	.	PUNCT	_	_	3	punct	_	LTranslit=.|Translit=.
 
 # sent_id = 92
@@ -1318,7 +1318,7 @@
 # text = मिरवणूक निघाली, शहरात आली.
 # translit = miravaṇūka nighālī, śaharāta ālī.
 1	मिरवणूक	मिरवणूक	NOUN	_	Case=Nom|Gender=Fem|Number=Sing	2	nsubj	_	LTranslit=miravaṇūka|Translit=miravaṇūka
-2	निघाली	निघाली	VERB	_	Aspect=Perf|Gender=Fem|Mood=Ind|Number=Sing|Person=3|VerbForm=Fin	0	root	_	LTranslit=nighālī|SpaceAfter=No|Translit=nighālī
+2	निघाली	निघणे	VERB	_	Aspect=Perf|Gender=Fem|Mood=Ind|Number=Sing|Person=3|VerbForm=Fin	0	root	_	LTranslit=nighaṇe|SpaceAfter=No|Translit=nighālī
 3	,	,	PUNCT	_	_	5	punct	_	LTranslit=,|Translit=,
 4	शहरात	शहर	NOUN	_	Case=Loc|Gender=Neut|Number=Sing	5	obl	_	LTranslit=śahara|Translit=śaharāta
 5	आली	येणे	VERB	_	Aspect=Perf|Gender=Fem|Mood=Ind|Number=Sing|Person=3|VerbForm=Fin	2	parataxis	_	LTranslit=yeṇe|SpaceAfter=No|Translit=ālī
@@ -1523,7 +1523,7 @@
 2	वेळाने	वेळ	NOUN	_	Case=Ins|Gender=Fem|Number=Sing	5	obl	_	LTranslit=veḷa|Translit=veḷāne
 3	खुशमस्कऱ्या	खुशमस्कऱ्या	NOUN	_	Case=Nom|Gender=Masc|Number=Sing	5	nsubj	_	LTranslit=khuśamaskaṟyā|Translit=khuśamaskaṟyā
 4	जायला	जाणे	VERB	_	VerbForm=Sup	5	xcomp	_	LTranslit=jāṇe|Translit=jāyalā
-5	निघाला	निघाला	VERB	_	Aspect=Perf|Gender=Masc|Mood=Ind|Number=Sing|Person=3|VerbForm=Fin	0	root	_	LTranslit=nighālā|SpaceAfter=No|Translit=nighālā
+5	निघाला	निघणे	VERB	_	Aspect=Perf|Gender=Masc|Mood=Ind|Number=Sing|Person=3|VerbForm=Fin	0	root	_	LTranslit=nighaṇe|SpaceAfter=No|Translit=nighālā
 6	.	.	PUNCT	_	_	5	punct	_	LTranslit=.|Translit=.
 
 # sent_id = 133
@@ -2647,7 +2647,7 @@
 4-5	सर्पाबरोबर	_	_	_	_	_	_	_	Translit=sarpābarobara
 4	सर्पा	सर्प	NOUN	_	Case=Abs|Gender=Masc|Number=Sing	6	obl	_	LTranslit=sarpa|Translit=sarpā
 5	बरोबर	बरोबर	ADP	_	_	4	case	_	LTranslit=barobara|Translit=barobara
-6	निघाला	निघाला	VERB	_	Aspect=Perf|Gender=Masc|Mood=Ind|Number=Sing|Person=3|VerbForm=Fin	0	root	_	LTranslit=nighālā|SpaceAfter=No|Translit=nighālā
+6	निघाला	निघणे	VERB	_	Aspect=Perf|Gender=Masc|Mood=Ind|Number=Sing|Person=3|VerbForm=Fin	0	root	_	LTranslit=nighaṇe|SpaceAfter=No|Translit=nighālā
 7	.	.	PUNCT	_	_	6	punct	_	LTranslit=.|Translit=.
 
 # sent_id = 220
@@ -2901,7 +2901,7 @@
 1	रात्री	रात्री	ADV	_	_	4	advmod	_	LTranslit=rātrī|Translit=rātrī
 2	चौघे	चौघे	NUM	_	Case=Nom|Gender=Neut|Number=Plur	3	nummod	_	LTranslit=caughe|Translit=caughe
 3	भावंडे	भावंड	NOUN	_	Case=Nom|Gender=Neut|Number=Plur	4	nsubj	_	LTranslit=bhāvaṁḍa|Translit=bhāvaṁḍe
-4	निघाली	निघाली	VERB	_	Aspect=Perf|Gender=Neut|Mood=Ind|Number=Plur|Person=3|VerbForm=Fin	0	root	_	LTranslit=nighālī|SpaceAfter=No|Translit=nighālī
+4	निघाली	निघणे	VERB	_	Aspect=Perf|Gender=Neut|Mood=Ind|Number=Plur|Person=3|VerbForm=Fin	0	root	_	LTranslit=nighaṇe|SpaceAfter=No|Translit=nighālī
 5	.	.	PUNCT	_	_	4	punct	_	LTranslit=.|Translit=.
 
 # sent_id = 240
