@@ -10,7 +10,7 @@
     <dev><sentences>46</sentences><tokens>400</tokens><words>438</words><fused>37</fused></dev>
     <test><sentences>47</sentences><tokens>376</tokens><words>412</words><fused>36</fused></test>
   </size>
-  <lemmas unique="683" /><!-- ., तो, असणे, चा, ,, ", येणे, मी, म्हणणे, !, जाणे, तू, ?, राजपुत्र, राजा -->
+  <lemmas unique="682" /><!-- ., तो, असणे, चा, ,, ", येणे, मी, म्हणणे, !, जाणे, तू, ?, राजपुत्र, राजा -->
   <forms unique="1105" /><!-- ., ,, ", तो, आहे, !, च्या, ?, ची, त्या, ती, म्हणाला, नाही, चे, वर -->
   <fusions unique="230" /><!-- माझी, तुझी, त्याच्या, त्याचे, आपल्या, तिच्या, राजाच्या, कानावर, तुमचा, माझा, अंतरावर, तुझे, त्याची, माझ्या, राजपुत्राची -->
   <!-- Statistics of universal POS tags. The comments show the most frequent lemmas. -->
@@ -29,7 +29,7 @@
     <tag name="PROPN">55</tag><!-- जेम्स, भीमा, केशवचंद्र, मेरी, भीम, केशवबाबा, भीमी -->
     <tag name="PUNCT">748</tag><!-- ., ,, ", !, ?, ', -, ; -->
     <tag name="SCONJ">27</tag><!-- असे, की, म्हणून, तर, तरी, असा, कि, तसा -->
-    <tag name="VERB">721</tag><!-- येणे, म्हणणे, जाणे, होणे, करणे, देणे, बसणे, घेणे, निघणे, लागणे -->
+    <tag name="VERB">721</tag><!-- येणे, म्हणणे, जाणे, होणे, करणे, देणे, सांगणे, बसणे, घेणे, निघणे -->
     <tag name="X">1</tag><!-- _ -->
   </tags>
   <!-- Statistics of features and values. The comments show the most frequent word forms. -->

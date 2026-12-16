@@ -69,7 +69,7 @@
 5	साक्षीदार	साक्षीदार	NOUN	_	Case=Nom|Gender=Masc|Number=Sing	0	root	_	LTranslit=sākṣīdāra|Translit=sākṣīdāra
 6	का	का	CCONJ	_	_	8	cc	_	LTranslit=kā|Translit=kā
 7	खोटे	खोटा	ADJ	_	Case=Nom|Gender=Neut|Number=Sing	8	compound:lvc	_	LTranslit=khoṭā|Translit=khoṭe
-8	सांगतात	सांगसांगणे	VERB	_	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	5	conj	_	LTranslit=sāṁgasāṁgaṇe|SpaceAfter=No|Translit=sāṁgatāta
+8	सांगतात	सांगणे	VERB	_	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	5	conj	_	LTranslit=sāṁgaṇe|SpaceAfter=No|Translit=sāṁgatāta
 9	?	?	PUNCT	_	_	8	punct	_	LTranslit=?|SpaceAfter=No|Translit=?
 10	"	"	PUNCT	_	_	5	punct	_	LTranslit="|Translit="
 11	वकील	वकील	NOUN	_	Case=Nom|Gender=Masc|Number=Sing	12	nsubj	_	LTranslit=vakīla|Translit=vakīla

@@ -1741,7 +1741,7 @@
 3-4	त्याप्रमाणे	_	_	_	_	_	_	_	Translit=tyāpramāṇe
 3	त्या	तो	PRON	_	Case=Abs|Deixis=Remt|Gender=Neut|Number=Sing|Person=3|PronType=Dem	5	obl	_	LTranslit=to|Translit=tyā
 4	प्रमाणे	प्रमाणे	ADP	_	_	3	case	_	LTranslit=pramāṇe|Translit=pramāṇe
-5	सांगितले	सांगसांगणे	VERB	_	Aspect=Perf|Gender=Neut|Mood=Ind|Number=Sing|Person=3|VerbForm=Fin	0	root	_	LTranslit=sāṁgasāṁgaṇe|Translit=sāṁgitale
+5	सांगितले	सांगणे	VERB	_	Aspect=Perf|Gender=Neut|Mood=Ind|Number=Sing|Person=3|VerbForm=Fin	0	root	_	LTranslit=sāṁgaṇe|Translit=sāṁgitale
 6	आणि	आणि	CCONJ	_	_	9	cc	_	LTranslit=āṇi|Translit=āṇi
 7	तो	तो	PRON	_	Case=Nom|Deixis=Remt|Gender=Masc|Number=Sing|Person=3|PronType=Dem	9	nsubj	_	LTranslit=to|Translit=to
 8	परत	परत	ADV	_	_	9	advmod	_	LTranslit=parata|Translit=parata
@@ -1851,7 +1851,7 @@
 1	त्याने	तो	PRON	_	Case=Erg|Deixis=Remt|Gender=Masc|Number=Sing|Person=3|PronType=Dem	4	nsubj	_	LTranslit=to|Translit=tyāne
 2	तो	तो	DET	_	Case=Nom|Deixis=Prox|Gender=Masc|Number=Sing|PronType=Dem	3	det	_	LTranslit=to|Translit=to
 3	वृत्तान्त	वृत्तान्त	NOUN	_	Case=Acc|Gender=Masc|Number=Sing	4	obj	_	LTranslit=vr̥ttānta|Translit=vr̥ttānta
-4	सांगितला	सांगसांगणे	VERB	_	Aspect=Perf|Gender=Masc|Mood=Ind|Number=Sing|Person=3|VerbForm=Fin	0	root	_	LTranslit=sāṁgasāṁgaṇe|SpaceAfter=No|Translit=sāṁgitalā
+4	सांगितला	सांगणे	VERB	_	Aspect=Perf|Gender=Masc|Mood=Ind|Number=Sing|Person=3|VerbForm=Fin	0	root	_	LTranslit=sāṁgaṇe|SpaceAfter=No|Translit=sāṁgitalā
 5	.	.	PUNCT	_	_	4	punct	_	LTranslit=.|Translit=.
 
 # sent_id = 159
@@ -2014,7 +2014,7 @@
 # text = त्याला सांगा कि, बहीण तरी दे किंवा मागील राणीची समुद्रात पडलेली नथ आणून दे, नाहीतर डोके उडवीन! खुशमस्कऱ्याने सुचविले.
 # translit = tyālā sāṁgā ki, bahīṇa tarī de kiṁvā māgīla rāṇīcī samudrāta paḍalelī natha āṇūna de, nāhītara ḍoke uḍavīna! khuśamaskaṟyāne sucavile.
 1	त्याला	तो	PRON	_	Case=Dat|Deixis=Remt|Gender=Masc|Number=Sing|Person=3|PronType=Dem	2	obj	_	LTranslit=to|Translit=tyālā
-2	सांगा	सांगसांगणे	VERB	_	Mood=Imp|Number=Plur|Person=2|VerbForm=Fin	0	root	_	LTranslit=sāṁgasāṁgaṇe|Translit=sāṁgā
+2	सांगा	सांगणे	VERB	_	Mood=Imp|Number=Plur|Person=2|VerbForm=Fin	0	root	_	LTranslit=sāṁgaṇe|Translit=sāṁgā
 3	कि	कि	SCONJ	_	_	7	mark	_	LTranslit=ki|SpaceAfter=No|Translit=ki
 4	,	,	PUNCT	_	_	3	punct	_	LTranslit=,|Translit=,
 5	बहीण	बहीण	NOUN	_	Case=Acc|Gender=Fem|Number=Sing	7	obj	_	LTranslit=bahīṇa|Translit=bahīṇa
@@ -2261,7 +2261,7 @@
 16	मोती	मोती	NOUN	_	Case=Acc|Gender=Masc|Number=Plur	17	obj	_	LTranslit=motī|Translit=motī
 17	निवडून	निवडणे	VERB	_	Aspect=Perf|VerbForm=Conv	19	advcl	_	LTranslit=nivaḍaṇe|Translit=nivaḍūna
 18	घ्यायला	घेणे	VERB	_	VerbForm=Sup	17	compound:svc	_	LTranslit=gheṇe|Translit=ghyāyalā
-19	सांग	सांगसांगणे	VERB	_	Mood=Imp|Number=Sing|Person=2|VerbForm=Fin	5	parataxis	_	LTranslit=sāṁgasāṁgaṇe|SpaceAfter=No|Translit=sāṁga
+19	सांग	सांगणे	VERB	_	Mood=Imp|Number=Sing|Person=2|VerbForm=Fin	5	parataxis	_	LTranslit=sāṁgaṇe|SpaceAfter=No|Translit=sāṁga
 20	.	.	PUNCT	_	_	19	punct	_	LTranslit=.|Translit=.
 
 # sent_id = 188
@@ -2294,7 +2294,7 @@
 1	राजपुत्र	राजपुत्र	NOUN	_	Case=Nom|Gender=Masc|Number=Sing	4	nsubj	_	LTranslit=rājaputra|Translit=rājaputra
 2	राजाला	राजा	NOUN	_	Case=Dat|Gender=Masc|Number=Sing	4	obj	_	LTranslit=rājā|Translit=rājālā
 3	तसे	तसा	ADV	_	_	4	advmod	_	LTranslit=tasā|Translit=tase
-4	सांगून	सांगसांगणे	VERB	_	Aspect=Perf|VerbForm=Conv	9	advcl	_	LTranslit=sāṁgasāṁgaṇe|Translit=sāṁgūna
+4	सांगून	सांगणे	VERB	_	Aspect=Perf|VerbForm=Conv	9	advcl	_	LTranslit=sāṁgaṇe|Translit=sāṁgūna
 5-6	आपल्या	_	_	_	_	_	_	_	Translit=āpalyā
 5	आपल	आपण	PRON	_	PronType=Prs	7	nmod:poss	_	LTranslit=āpaṇa|Translit=āpala
 6	च्या	चा	ADP	_	Case=Abs	5	case	_	LTranslit=cā|Translit=cyā
@@ -2392,7 +2392,7 @@
 1	राजपुत्राने	राजपुत्र	NOUN	_	Case=Erg|Gender=Masc|Number=Sing	4	nsubj	_	LTranslit=rājaputra|Translit=rājaputrāne
 2	सारी	सारी	ADJ	_	Case=Nom|Gender=Fem|Number=Sing	3	amod	_	LTranslit=sārī|Translit=sārī
 3	कथा	कथा	NOUN	_	Case=Acc|Gender=Fem|Number=Sing	4	obj	_	LTranslit=kathā|Translit=kathā
-4	सांगितली	सांगसांगणे	VERB	_	Aspect=Perf|Gender=Fem|Mood=Ind|Number=Sing|Person=3|VerbForm=Fin	0	root	_	LTranslit=sāṁgasāṁgaṇe|SpaceAfter=No|Translit=sāṁgitalī
+4	सांगितली	सांगणे	VERB	_	Aspect=Perf|Gender=Fem|Mood=Ind|Number=Sing|Person=3|VerbForm=Fin	0	root	_	LTranslit=sāṁgaṇe|SpaceAfter=No|Translit=sāṁgitalī
 5	.	.	PUNCT	_	_	4	punct	_	LTranslit=.|Translit=.
 
 # sent_id = 201
@@ -2480,7 +2480,7 @@
 7	पाठवा	पाठवणे	VERB	_	Mood=Imp|Number=Plur|Person=2|VerbForm=Fin	0	root	_	LTranslit=pāṭhavaṇe|Translit=pāṭhavā
 8	असे	असे	SCONJ	_	_	10	mark	_	LTranslit=ase|Translit=ase
 9	त्याने	तो	PRON	_	Case=Erg|Deixis=Remt|Gender=Masc|Number=Sing|Person=3|PronType=Dem	10	nsubj	_	LTranslit=to|Translit=tyāne
-10	सांगितले	सांगसांगणे	VERB	_	Aspect=Perf|Gender=Neut|Mood=Ind|Number=Sing|Person=3|VerbForm=Fin	7	ccomp	_	LTranslit=sāṁgasāṁgaṇe|SpaceAfter=No|Translit=sāṁgitale
+10	सांगितले	सांगणे	VERB	_	Aspect=Perf|Gender=Neut|Mood=Ind|Number=Sing|Person=3|VerbForm=Fin	7	ccomp	_	LTranslit=sāṁgaṇe|SpaceAfter=No|Translit=sāṁgitale
 11	.	.	PUNCT	_	_	10	punct	_	LTranslit=.|Translit=.
 
 # sent_id = 207
@@ -2773,7 +2773,7 @@
 5	वडिलां	वडिल	NOUN	_	Case=Abs|Gender=Masc|Number=Plur	7	nmod:poss	_	LTranslit=vaḍila|Translit=vaḍilāṁ
 6	चा	चा	ADP	_	Gender=Masc|Number=Sing	5	case	_	LTranslit=cā|Translit=cā
 7	निरोप	निरोप	NOUN	_	Case=Acc|Gender=Masc|Number=Sing	8	obj	_	LTranslit=niropa|Translit=niropa
-8	सांगितला	सांगसांगणे	VERB	_	Aspect=Perf|Gender=Masc|Mood=Ind|Number=Sing|Person=3|VerbForm=Fin	0	root	_	LTranslit=sāṁgasāṁgaṇe|SpaceAfter=No|Translit=sāṁgitalā
+8	सांगितला	सांगणे	VERB	_	Aspect=Perf|Gender=Masc|Mood=Ind|Number=Sing|Person=3|VerbForm=Fin	0	root	_	LTranslit=sāṁgaṇe|SpaceAfter=No|Translit=sāṁgitalā
 9	.	.	PUNCT	_	_	8	punct	_	LTranslit=.|Translit=.
 
 # sent_id = 230
@@ -2783,7 +2783,7 @@
 2	खुशमस्कऱ्यास	खुशमस्कऱ्या	NOUN	_	Case=Dat|Gender=Masc|Number=Sing	3	obj	_	LTranslit=khuśamaskaṟyā|Translit=khuśamaskaṟyāsa
 3	बोलावले	बोलावणे	VERB	_	Aspect=Perf|Gender=Neut|Mood=Ind|Number=Sing|Person=3|VerbForm=Fin	0	root	_	LTranslit=bolāvaṇe|Translit=bolāvale
 4	व	व	CCONJ	_	_	5	cc	_	LTranslit=va|Translit=va
-5	सांगितले	सांगसांगणे	VERB	_	Aspect=Perf|Gender=Neut|Mood=Ind|Number=Sing|Person=3|VerbForm=Fin	3	conj	_	LTranslit=sāṁgasāṁgaṇe|SpaceAfter=No|Translit=sāṁgitale
+5	सांगितले	सांगणे	VERB	_	Aspect=Perf|Gender=Neut|Mood=Ind|Number=Sing|Person=3|VerbForm=Fin	3	conj	_	LTranslit=sāṁgaṇe|SpaceAfter=No|Translit=sāṁgitale
 6	,	,	PUNCT	_	_	15	punct	_	LTranslit=,|Translit=,
 7	अरे	अरे	INTJ	_	_	15	vocative	_	LTranslit=are|SpaceAfter=No|Translit=are
 8	,	,	PUNCT	_	_	7	punct	_	LTranslit=,|Translit=,
@@ -4081,7 +4081,7 @@
 10	पण	पण	CCONJ	_	_	13	cc	_	LTranslit=paṇa|Translit=paṇa
 11	तिला	तो	PRON	_	Case=Dat|Deixis=Remt|Gender=Fem|Number=Sing|Person=3|PronType=Dem	13	nsubj	_	LTranslit=to|Translit=tilā
 12	हे	हा	PRON	_	Case=Acc|Deixis=Prox|Gender=Neut|Number=Sing|Person=3|PronType=Dem	13	obj	_	LTranslit=hā|Translit=he
-13	सांगायचे	सांगसांगणे	VERB	_	Gender=Fem|Mood=Des|Number=Sing|Person=3|VerbForm=Part	3	conj	_	LTranslit=sāṁgasāṁgaṇe|Translit=sāṁgāyace
+13	सांगायचे	सांगणे	VERB	_	Gender=Fem|Mood=Des|Number=Sing|Person=3|VerbForm=Part	3	conj	_	LTranslit=sāṁgaṇe|Translit=sāṁgāyace
 14	नाही	असणे	AUX	_	Mood=Ind|Number=Sing|Person=3|Polarity=Neg|VerbForm=Fin	13	aux	_	LTranslit=asaṇe|Translit=nāhī
 15	आहे	असणे	AUX	_	Mood=Ind|Number=Sing|Person=3|Polarity=Pos|Tense=Pres|VerbForm=Fin	13	aux	_	LTranslit=asaṇe|SpaceAfter=No|Translit=āhe
 16	.	.	PUNCT	_	_	13	punct	_	LTranslit=.|Translit=.
