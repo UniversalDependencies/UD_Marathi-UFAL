@@ -517,7 +517,7 @@
 # translit = kāhī aṁtara cālūna gelyāvara māgūna koṇītarī māṇūsa yeta āhe, ase tyālā vāṭale.
 1	काही	काही	DET	_	PronType=Ind	2	det	_	LTranslit=kāhī|Translit=kāhī
 2	अंतर	अंतर	NOUN	_	Case=Nom|Gender=Neut|Number=Sing	3	obl	_	LTranslit=aṁtara|Translit=aṁtara
-3	चालून	चालून	VERB	_	Aspect=Perf|VerbForm=Conv	4	advcl	_	LTranslit=cālūna|Translit=cālūna
+3	चालून	चालणे	VERB	_	Aspect=Perf|VerbForm=Conv	4	advcl	_	LTranslit=cālaṇe|Translit=cālūna
 4-5	गेल्यावर	_	_	_	_	_	_	_	Translit=gelyāvara
 4	गेल्या	जाणे	VERB	_	Aspect=Perf|Case=Abs|VerbForm=Fin	10	advcl	_	LTranslit=jāṇe|Translit=gelyā
 5	वर	वर	ADP	_	_	4	case	_	LTranslit=vara|Translit=vara
@@ -695,7 +695,7 @@
 2	अर्धा	अर्धा	ADJ	_	Case=Nom|Gender=Masc|Number=Sing	3	amod	_	LTranslit=ardhā|Translit=ardhā
 3	लाडू	लाडू	NOUN	_	Case=Acc|Gender=Masc|Number=Sing	5	obj	_	LTranslit=lāḍū|Translit=lāḍū
 4	दोघांनी	दोघे	PRON	_	Case=Erg|Gender=Masc|Number=Plur|Person=3|PronType=Dem	5	nsubj	_	LTranslit=doghe|Translit=doghāṁnī
-5	खाल्ला	खाल्ला	VERB	_	Aspect=Perf|Gender=Masc|Number=Sing|Person=3|VerbForm=Fin	0	root	_	LTranslit=khāllā|SpaceAfter=No|Translit=khāllā
+5	खाल्ला	खाणे	VERB	_	Aspect=Perf|Gender=Masc|Number=Sing|Person=3|VerbForm=Fin	0	root	_	LTranslit=khāṇe|SpaceAfter=No|Translit=khāllā
 6	.	.	PUNCT	_	_	5	punct	_	LTranslit=.|Translit=.
 
 # sent_id = 58
@@ -4092,7 +4092,7 @@
 1	मेरी	मेरी	PROPN	_	Case=Nom|Gender=Fem|Number=Sing	4	nsubj	_	LTranslit=merī|Translit=merī
 2	सावकाश	सावकाश	ADV	_	_	4	advmod	_	LTranslit=sāvakāśa|Translit=sāvakāśa
 3	बागेत	बाग	NOUN	_	Case=Loc|Gender=Fem|Number=Sing	4	obl	_	LTranslit=bāga|Translit=bāgeta
-4	चालते	चालते	VERB	_	Aspect=Imp|Gender=Fem|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	LTranslit=cālate|SpaceAfter=No|Translit=cālate
+4	चालते	चालणे	VERB	_	Aspect=Imp|Gender=Fem|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	LTranslit=cālaṇe|SpaceAfter=No|Translit=cālate
 5	.	.	PUNCT	_	_	4	punct	_	LTranslit=.|Translit=.
 
 # sent_id = 337

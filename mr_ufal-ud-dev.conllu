@@ -389,7 +389,7 @@
 4	वर	वर	ADP	_	_	3	case	_	LTranslit=vara|Translit=vara
 5	ते	तो	PRON	_	Case=Nom|Deixis=Remt|Gender=Masc|Number=Plur|Person=3|PronType=Dem	7	nsubj	_	LTranslit=to|Translit=te
 6	कागाळ्या	कागाळी	NOUN	_	Case=Acc|Gender=Fem|Number=Plur	7	obj	_	LTranslit=kāgāḷī|Translit=kāgāḷyā
-7	घालतील	घालतील	VERB	_	Number=Plur|Person=3|Tense=Fut|VerbForm=Fin	0	root	_	LTranslit=ghālatīla|SpaceAfter=No|Translit=ghālatīla
+7	घालतील	घालणे	VERB	_	Number=Plur|Person=3|Tense=Fut|VerbForm=Fin	0	root	_	LTranslit=ghālaṇe|SpaceAfter=No|Translit=ghālatīla
 8	,	,	PUNCT	_	_	11	punct	_	LTranslit=,|Translit=,
 9	अशी	असा	SCONJ	_	_	11	mark	_	LTranslit=asā|Translit=aśī
 10	त्याला	तो	PRON	_	Case=Dat|Deixis=Remt|Gender=Masc|Number=Sing|Person=3|PronType=Dem	11	nsubj	_	LTranslit=to|Translit=tyālā
