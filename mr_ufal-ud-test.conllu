@@ -10,7 +10,7 @@
 5	जिवा	जिवा	NOUN	_	Case=Abs|Gender=Masc|Number=Sing	7	obl	_	LTranslit=jivā|Translit=jivā
 6	वर	वर	ADP	_	_	5	case	_	LTranslit=vara|Translit=vara
 7	येत	येणे	VERB	_	Aspect=Imp|VerbForm=Part	0	root	_	LTranslit=yeṇe|Translit=yeta
-8	होते	असणे	AUX	_	Gender=Neut|Number=Sing|Person=3|Polarity=Pos|Tense=Past|VerbForm=Fin	7	aux	_	LTranslit=asaṇe|SpaceAfter=No|Translit=hote
+8	होते	असणे	AUX	_	Gender=Neut|Mood=Ind|Number=Sing|Person=3|Polarity=Pos|Tense=Past|VerbForm=Fin	7	aux	_	LTranslit=asaṇe|SpaceAfter=No|Translit=hote
 9	.	.	PUNCT	_	_	7	punct	_	LTranslit=.|Translit=.
 
 # sent_id = 393
@@ -20,7 +20,7 @@
 2	पाशात	पाशा	NOUN	_	Case=Loc|Gender=Masc|Number=Sing	5	obl	_	LTranslit=pāśā|Translit=pāśāta
 3	सारे	सारा	ADJ	_	Case=Nom|Gender=Masc|Number=Plur	4	amod	_	LTranslit=sārā|Translit=sāre
 4	शेतकरी	शेतकरी	NOUN	_	Case=Abs|Gender=Masc|Number=Plur	5	obj	_	LTranslit=śetakarī|Translit=śetakarī
-5	सापडले	सापडणे	VERB	_	Aspect=Perf|Gender=Masc|Number=Plur|Person=3|VerbForm=Fin	0	root	_	LTranslit=sāpaḍaṇe|SpaceAfter=No|Translit=sāpaḍale
+5	सापडले	सापडणे	VERB	_	Aspect=Perf|Gender=Masc|Mood=Ind|Number=Plur|Person=3|VerbForm=Fin	0	root	_	LTranslit=sāpaḍaṇe|SpaceAfter=No|Translit=sāpaḍale
 6	.	.	PUNCT	_	_	5	punct	_	LTranslit=.|Translit=.
 
 # sent_id = 395
@@ -32,7 +32,7 @@
 3	मूळचे	मूळचा	ADJ	_	Case=Nom|Gender=Masc|Number=Plur	4	amod	_	LTranslit=mūḷacā|Translit=mūḷace
 4	मालक	मालक	NOUN	_	Case=Nom|Gender=Masc|Number=Plur	6	nsubj	_	LTranslit=mālaka|Translit=mālaka
 5	मजूर	मजूर	ADJ	_	Case=Nom	6	xcomp	_	LTranslit=majūra|Translit=majūra
-6	झाले	होणे	VERB	_	Aspect=Perf|Gender=Masc|Number=Plur|Person=3|VerbForm=Fin	0	root	_	LTranslit=hoṇe|SpaceAfter=No|Translit=jhāle
+6	झाले	होणे	VERB	_	Aspect=Perf|Gender=Masc|Mood=Ind|Number=Plur|Person=3|VerbForm=Fin	0	root	_	LTranslit=hoṇe|SpaceAfter=No|Translit=jhāle
 7	.	.	PUNCT	_	_	6	punct	_	LTranslit=.|Translit=.
 
 # sent_id = 397
@@ -42,7 +42,7 @@
 2	ते	तो	PRON	_	Case=Acc|Deixis=Remt|Gender=Neut|Number=Sing|Person=3|PronType=Dem	3	obj	_	LTranslit=to|Translit=te
 3	सहन	सहन	ADV	_	_	4	compound:lvc	_	LTranslit=sahana|Translit=sahana
 4	होत	होणे	VERB	_	Aspect=Imp|VerbForm=Part	0	root	_	LTranslit=hoṇe|Translit=hota
-5	नव्हते	असणे	AUX	_	Gender=Neut|Number=Sing|Person=3|Polarity=Neg|Tense=Past|VerbForm=Fin	4	aux	_	LTranslit=asaṇe|SpaceAfter=No|Translit=navhate
+5	नव्हते	असणे	AUX	_	Gender=Neut|Mood=Ind|Number=Sing|Person=3|Polarity=Neg|Tense=Past|VerbForm=Fin	4	aux	_	LTranslit=asaṇe|SpaceAfter=No|Translit=navhate
 6	.	.	PUNCT	_	_	4	punct	_	LTranslit=.|Translit=.
 
 # sent_id = 399
@@ -55,7 +55,7 @@
 4	शेवट	शेवट	NOUN	_	Case=Abs|Gender=Masc|Number=Sing	6	nmod:poss	_	LTranslit=śevaṭa|Translit=śevaṭa
 5	ची	चा	ADP	_	Gender=Fem|Number=Sing	4	case	_	LTranslit=cā|Translit=cī
 6	बाचाबाची	बाचाबाची	NOUN	_	Case=Nom|Gender=Fem|Number=Sing	7	nsubj	_	LTranslit=bācābācī|Translit=bācābācī
-7	झाली	होणे	VERB	_	Aspect=Perf|Gender=Fem|Number=Sing|Person=3|VerbForm=Fin	0	root	_	LTranslit=hoṇe|SpaceAfter=No|Translit=jhālī
+7	झाली	होणे	VERB	_	Aspect=Perf|Gender=Fem|Mood=Ind|Number=Sing|Person=3|VerbForm=Fin	0	root	_	LTranslit=hoṇe|SpaceAfter=No|Translit=jhālī
 8	.	.	PUNCT	_	_	7	punct	_	LTranslit=.|Translit=.
 
 # sent_id = 400
@@ -65,7 +65,7 @@
 2	का	का	ADV	_	_	5	advmod	_	LTranslit=kā|Translit=kā
 3	ही	हा	DET	_	Deixis=Prox|Gender=Fem|Number=Sing|PronType=Dem	4	det	_	LTranslit=hā|Translit=hī
 4	जमीन	जमीन	NOUN	_	Case=Acc|Gender=Fem|Number=Sing	5	obj	_	LTranslit=jamīna|Translit=jamīna
-5	लाटणार	लाटणे	VERB	_	Aspect=Prosp|VerbForm=Fin	0	root	_	LTranslit=lāṭaṇe|SpaceAfter=No|Translit=lāṭaṇāra
+5	लाटणार	लाटणे	VERB	_	Aspect=Prosp|Mood=Ind|VerbForm=Fin	0	root	_	LTranslit=lāṭaṇe|SpaceAfter=No|Translit=lāṭaṇāra
 6	?	?	PUNCT	_	_	5	punct	_	LTranslit=?|Translit=?
 
 # sent_id = 401
@@ -92,7 +92,7 @@
 7	कामा	काम	NOUN	_	Case=Abs|Gender=Neut|Number=Sing	10	obl	_	LTranslit=kāma|Translit=kāmā
 8	साठी	साठी	ADP	_	_	7	case	_	LTranslit=sāṭhī|Translit=sāṭhī
 9	यावे	येणे	VERB	_	Gender=Neut|Mood=Sub|Number=Sing|Person=3|VerbForm=Fin	10	xcomp	_	LTranslit=yeṇe|Translit=yāve
-10	लागेल	लागणे	VERB	_	Number=Sing|Person=3|Tense=Fut|VerbForm=Fin	0	root	_	LTranslit=lāgaṇe|SpaceAfter=No|Translit=lāgela
+10	लागेल	लागणे	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin	0	root	_	LTranslit=lāgaṇe|SpaceAfter=No|Translit=lāgela
 11	?	?	PUNCT	_	_	10	punct	_	LTranslit=?|Translit=?
 
 # sent_id = 403
@@ -106,7 +106,7 @@
 5	बसून	बसणे	VERB	_	Aspect=Perf|VerbForm=Conv	6	advcl	_	LTranslit=basaṇe|Translit=basūna
 6	विचार	विचार	NOUN	_	Case=Nom|Gender=Masc|Number=Sing	7	compound:lvc	_	LTranslit=vicāra|Translit=vicāra
 7	करीत	करणे	VERB	_	Aspect=Imp|VerbForm=Part	0	root	_	LTranslit=karaṇe|Translit=karīta
-8	होता	असणे	AUX	_	Gender=Masc|Number=Sing|Person=3|Polarity=Pos|Tense=Past|VerbForm=Fin	7	aux	_	LTranslit=asaṇe|SpaceAfter=No|Translit=hotā
+8	होता	असणे	AUX	_	Gender=Masc|Mood=Ind|Number=Sing|Person=3|Polarity=Pos|Tense=Past|VerbForm=Fin	7	aux	_	LTranslit=asaṇe|SpaceAfter=No|Translit=hotā
 9	.	.	PUNCT	_	_	7	punct	_	LTranslit=.|Translit=.
 
 # sent_id = 404
@@ -118,7 +118,7 @@
 3	तोंड	तोंड	NOUN	_	Case=Nom|Gender=Neut|Number=Sing	6	nsubj	_	LTranslit=toṁḍa|Translit=toṁḍa
 4	चिंतेने	चिंता	NOUN	_	Case=Ins|Gender=Fem|Number=Sing	6	obl	_	LTranslit=ciṁtā|Translit=ciṁtene
 5	जरा	जरा	ADV	_	_	6	advmod	_	LTranslit=jarā|Translit=jarā
-6	काळवंडले	काळवंडणे	VERB	_	Aspect=Perf|Gender=Neut|Number=Sing|Person=3|VerbForm=Fin	0	root	_	LTranslit=kāḷavaṁḍaṇe|SpaceAfter=No|Translit=kāḷavaṁḍale
+6	काळवंडले	काळवंडणे	VERB	_	Aspect=Perf|Gender=Neut|Mood=Ind|Number=Sing|Person=3|VerbForm=Fin	0	root	_	LTranslit=kāḷavaṁḍaṇe|SpaceAfter=No|Translit=kāḷavaṁḍale
 7	.	.	PUNCT	_	_	6	punct	_	LTranslit=.|Translit=.
 
 # sent_id = 405
@@ -134,7 +134,7 @@
 7	लहान	लहान	ADJ	_	Case=Abs	8	amod	_	LTranslit=lahāna|Translit=lahāna
 8	भावंडाला	भावंड	NOUN	_	Case=Acc|Gender=Neut|Number=Sing	9	obj	_	LTranslit=bhāvaṁḍa|Translit=bhāvaṁḍālā
 9	घेऊन	घेणे	VERB	_	Aspect=Perf|VerbForm=Conv	10	advcl	_	LTranslit=gheṇe|Translit=gheūna
-10	आली	येणे	VERB	_	Aspect=Perf|Gender=Fem|Number=Sing|Person=3|VerbForm=Fin	0	root	_	LTranslit=yeṇe|SpaceAfter=No|Translit=ālī
+10	आली	येणे	VERB	_	Aspect=Perf|Gender=Fem|Mood=Ind|Number=Sing|Person=3|VerbForm=Fin	0	root	_	LTranslit=yeṇe|SpaceAfter=No|Translit=ālī
 11	.	.	PUNCT	_	_	10	punct	_	LTranslit=.|Translit=.
 
 # sent_id = 406
@@ -145,12 +145,12 @@
 3	,	,	PUNCT	_	_	2	punct	_	LTranslit=,|Translit=,
 4	आईने	आई	NOUN	_	Case=Erg|Gender=Fem|Number=Sing	6	nsubj	_	LTranslit=āī|Translit=āīne
 5	घरी	घरी	ADV	_	_	6	obl	_	LTranslit=gharī|Translit=gharī
-6	बोलावले	बोलावणे	VERB	_	Aspect=Perf|Gender=Neut|Number=Sing|Person=3|VerbForm=Fin	0	root	_	LTranslit=bolāvaṇe|Translit=bolāvale
-7	आहे	असणे	AUX	_	Number=Sing|Person=3|Polarity=Pos|Tense=Pres|VerbForm=Fin	6	aux	_	LTranslit=asaṇe|SpaceAfter=No|Translit=āhe
+6	बोलावले	बोलावणे	VERB	_	Aspect=Perf|Gender=Neut|Mood=Ind|Number=Sing|Person=3|VerbForm=Fin	0	root	_	LTranslit=bolāvaṇe|Translit=bolāvale
+7	आहे	असणे	AUX	_	Mood=Ind|Number=Sing|Person=3|Polarity=Pos|Tense=Pres|VerbForm=Fin	6	aux	_	LTranslit=asaṇe|SpaceAfter=No|Translit=āhe
 8	.	.	PUNCT	_	_	6	punct	_	LTranslit=.|SpaceAfter=No|Translit=.
 9	"	"	PUNCT	_	_	6	punct	_	LTranslit="|Translit="
 10	ती	तो	PRON	_	Case=Nom|Deixis=Remt|Gender=Fem|Number=Sing|Person=3|PronType=Dem	11	nsubj	_	LTranslit=to|Translit=tī
-11	म्हणाली	म्हणणे	VERB	_	Aspect=Perf|Gender=Fem|Number=Sing|Person=3|VerbForm=Fin	6	parataxis	_	LTranslit=mhaṇaṇe|SpaceAfter=No|Translit=mhaṇālī
+11	म्हणाली	म्हणणे	VERB	_	Aspect=Perf|Gender=Fem|Mood=Ind|Number=Sing|Person=3|VerbForm=Fin	6	parataxis	_	LTranslit=mhaṇaṇe|SpaceAfter=No|Translit=mhaṇālī
 12	.	.	PUNCT	_	_	11	punct	_	LTranslit=.|Translit=.
 
 # sent_id = 407
@@ -169,8 +169,8 @@
 # translit = "sāvakāra ālā āhe gharī."
 1	"	"	PUNCT	_	_	3	punct	_	LTranslit="|SpaceAfter=No|Translit="
 2	सावकार	सावकार	NOUN	_	Case=Nom|Gender=Masc|Number=Sing	3	nsubj	_	LTranslit=sāvakāra|Translit=sāvakāra
-3	आला	येणे	VERB	_	Aspect=Perf|Gender=Masc|Number=Sing|Person=3|VerbForm=Fin	0	root	_	LTranslit=yeṇe|Translit=ālā
-4	आहे	असणे	AUX	_	Number=Sing|Person=3|Polarity=Pos|Tense=Pres|VerbForm=Fin	3	aux	_	LTranslit=asaṇe|Translit=āhe
+3	आला	येणे	VERB	_	Aspect=Perf|Gender=Masc|Mood=Ind|Number=Sing|Person=3|VerbForm=Fin	0	root	_	LTranslit=yeṇe|Translit=ālā
+4	आहे	असणे	AUX	_	Mood=Ind|Number=Sing|Person=3|Polarity=Pos|Tense=Pres|VerbForm=Fin	3	aux	_	LTranslit=asaṇe|Translit=āhe
 5	घरी	घरी	ADV	_	_	3	obl	_	LTranslit=gharī|SpaceAfter=No|Translit=gharī
 6	.	.	PUNCT	_	_	3	punct	_	LTranslit=.|SpaceAfter=No|Translit=.
 7	"	"	PUNCT	_	_	3	punct	_	LTranslit="|Translit="
@@ -180,7 +180,7 @@
 # translit = "kāya mhaṇato to?"
 1	"	"	PUNCT	_	_	3	punct	_	LTranslit="|SpaceAfter=No|Translit="
 2	काय	काय	PRON	_	Case=Acc|PronType=Int	3	obj	_	LTranslit=kāya|Translit=kāya
-3	म्हणतो	म्हणणे	VERB	_	Aspect=Imp|Gender=Masc|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	LTranslit=mhaṇaṇe|Translit=mhaṇato
+3	म्हणतो	म्हणणे	VERB	_	Aspect=Imp|Gender=Masc|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	LTranslit=mhaṇaṇe|Translit=mhaṇato
 4	तो	तो	PRON	_	Case=Nom|Deixis=Remt|Gender=Masc|Number=Sing|Person=3|PronType=Dem	3	nsubj	_	LTranslit=to|SpaceAfter=No|Translit=to
 5	?	?	PUNCT	_	_	3	punct	_	LTranslit=?|SpaceAfter=No|Translit=?
 6	"	"	PUNCT	_	_	3	punct	_	LTranslit="|Translit="
@@ -190,7 +190,7 @@
 # translit = "āīlā mhaṇālā, 'hajāra rupaye ghyā va śeta dyā!' āṇi malā mhaṇālā, 'tujhyā bāpālā kāhī kaḷata nāhī.'
 1	"	"	PUNCT	_	_	3	punct	_	LTranslit="|SpaceAfter=No|Translit="
 2	आईला	आई	NOUN	_	Case=Dat|Gender=Fem|Number=Sing	3	obj	_	LTranslit=āī|Translit=āīlā
-3	म्हणाला	म्हणणे	VERB	_	Aspect=Perf|Gender=Masc|Number=Sing|Person=3|VerbForm=Fin	0	root	_	LTranslit=mhaṇaṇe|SpaceAfter=No|Translit=mhaṇālā
+3	म्हणाला	म्हणणे	VERB	_	Aspect=Perf|Gender=Masc|Mood=Ind|Number=Sing|Person=3|VerbForm=Fin	0	root	_	LTranslit=mhaṇaṇe|SpaceAfter=No|Translit=mhaṇālā
 4	,	,	PUNCT	_	_	8	punct	_	LTranslit=,|Translit=,
 5	'	'	PUNCT	_	_	8	punct	_	LTranslit='|SpaceAfter=No|Translit='
 6	हजार	हजार	NUM	_	_	7	nummod	_	LTranslit=hajāra|Translit=hajāra
@@ -203,7 +203,7 @@
 13	'	'	PUNCT	_	_	8	punct	_	LTranslit='|Translit='
 14	आणि	आणि	CCONJ	_	_	16	cc	_	LTranslit=āṇi|Translit=āṇi
 15	मला	मी	PRON	_	Case=Dat|Number=Sing|Person=1|PronType=Prs	16	obj	_	LTranslit=mī|Translit=malā
-16	म्हणाला	म्हणणे	VERB	_	Aspect=Perf|Gender=Masc|Number=Sing|Person=3|VerbForm=Fin	3	conj	_	LTranslit=mhaṇaṇe|SpaceAfter=No|Translit=mhaṇālā
+16	म्हणाला	म्हणणे	VERB	_	Aspect=Perf|Gender=Masc|Mood=Ind|Number=Sing|Person=3|VerbForm=Fin	3	conj	_	LTranslit=mhaṇaṇe|SpaceAfter=No|Translit=mhaṇālā
 17	,	,	PUNCT	_	_	23	punct	_	LTranslit=,|Translit=,
 18	'	'	PUNCT	_	_	23	punct	_	LTranslit='|SpaceAfter=No|Translit='
 19-20	तुझ्या	_	_	_	_	_	_	_	Translit=tujhyā
@@ -212,7 +212,7 @@
 21	बापाला	बाप	NOUN	_	Case=Dat|Gender=Masc|Number=Sing	23	nsubj	_	LTranslit=bāpa|Translit=bāpālā
 22	काही	काही	PRON	_	Number=Sing|Person=3|PronType=Dem	23	obj	_	LTranslit=kāhī|Translit=kāhī
 23	कळत	कळणे	VERB	_	Aspect=Imp|VerbForm=Part	16	parataxis	_	LTranslit=kaḷaṇe|Translit=kaḷata
-24	नाही	असणे	AUX	_	Number=Sing|Person=3|Polarity=Neg|VerbForm=Fin	23	aux	_	LTranslit=asaṇe|SpaceAfter=No|Translit=nāhī
+24	नाही	असणे	AUX	_	Mood=Ind|Number=Sing|Person=3|Polarity=Neg|VerbForm=Fin	23	aux	_	LTranslit=asaṇe|SpaceAfter=No|Translit=nāhī
 25	.	.	PUNCT	_	_	23	punct	_	LTranslit=.|SpaceAfter=No|Translit=.
 26	'	'	PUNCT	_	_	23	punct	_	LTranslit='|Translit='
 
@@ -225,7 +225,7 @@
 4	शेत	शेत	NOUN	_	Case=Acc|Gender=Neut|Number=Sing	7	obj	_	LTranslit=śeta|Translit=śeta
 5	का	का	ADV	_	_	7	discourse	_	LTranslit=kā|Translit=kā
 6	तुम्ही	तू	PRON	_	Case=Nom|Number=Plur|Person=2|PronType=Prs	7	nsubj	_	LTranslit=tū|Translit=tumhī
-7	विकणार	विकणे	VERB	_	Aspect=Prosp|VerbForm=Fin	0	root	_	LTranslit=vikaṇe|SpaceAfter=No|Translit=vikaṇāra
+7	विकणार	विकणे	VERB	_	Aspect=Prosp|Mood=Ind|VerbForm=Fin	0	root	_	LTranslit=vikaṇe|SpaceAfter=No|Translit=vikaṇāra
 8	?	?	PUNCT	_	_	7	punct	_	LTranslit=?|SpaceAfter=No|Translit=?
 9	"	"	PUNCT	_	_	7	punct	_	LTranslit="|Translit="
 
@@ -234,10 +234,10 @@
 # translit = "prāṇa gelā tarī vikaṇāra nāhī."
 1	"	"	PUNCT	_	_	5	punct	_	LTranslit="|SpaceAfter=No|Translit="
 2	प्राण	प्राण	NOUN	_	Case=Nom|Gender=Masc|Number=Sing	3	nsubj	_	LTranslit=prāṇa|Translit=prāṇa
-3	गेला	जाणे	VERB	_	Aspect=Perf|Gender=Masc|Number=Sing|Person=3|VerbForm=Fin	5	advcl	_	LTranslit=jāṇe|Translit=gelā
+3	गेला	जाणे	VERB	_	Aspect=Perf|Gender=Masc|Mood=Ind|Number=Sing|Person=3|VerbForm=Fin	5	advcl	_	LTranslit=jāṇe|Translit=gelā
 4	तरी	तरी	SCONJ	_	_	3	mark	_	LTranslit=tarī|Translit=tarī
-5	विकणार	विकणे	VERB	_	Aspect=Prosp|VerbForm=Fin	0	root	_	LTranslit=vikaṇe|Translit=vikaṇāra
-6	नाही	असणे	AUX	_	Number=Sing|Person=1|Polarity=Neg|VerbForm=Fin	5	aux	_	LTranslit=asaṇe|SpaceAfter=No|Translit=nāhī
+5	विकणार	विकणे	VERB	_	Aspect=Prosp|Mood=Ind|VerbForm=Fin	0	root	_	LTranslit=vikaṇe|Translit=vikaṇāra
+6	नाही	असणे	AUX	_	Mood=Ind|Number=Sing|Person=1|Polarity=Neg|VerbForm=Fin	5	aux	_	LTranslit=asaṇe|SpaceAfter=No|Translit=nāhī
 7	.	.	PUNCT	_	_	5	punct	_	LTranslit=.|SpaceAfter=No|Translit=.
 8	"	"	PUNCT	_	_	5	punct	_	LTranslit="|Translit="
 
@@ -250,7 +250,7 @@
 3	ची	चा	ADP	_	Gender=Fem|Number=Sing	2	case	_	LTranslit=cā|Translit=cī
 4	आई	आई	NOUN	_	Case=Nom|Gender=Fem|Number=Sing	6	nsubj	_	LTranslit=āī|Translit=āī
 5	काय	काय	PRON	_	Case=Acc|PronType=Int	6	obj	_	LTranslit=kāya|Translit=kāya
-6	म्हणाली	म्हणणे	VERB	_	Aspect=Perf|Gender=Fem|Number=Sing|Person=3|VerbForm=Fin	0	root	_	LTranslit=mhaṇaṇe|SpaceAfter=No|Translit=mhaṇālī
+6	म्हणाली	म्हणणे	VERB	_	Aspect=Perf|Gender=Fem|Mood=Ind|Number=Sing|Person=3|VerbForm=Fin	0	root	_	LTranslit=mhaṇaṇe|SpaceAfter=No|Translit=mhaṇālī
 7	?	?	PUNCT	_	_	6	punct	_	LTranslit=?|SpaceAfter=No|Translit=?
 8	"	"	PUNCT	_	_	6	punct	_	LTranslit="|Translit="
 
@@ -259,7 +259,7 @@
 # translit = "tī mhaṇālī, 'tyāṁnā vicārā.'"
 1	"	"	PUNCT	_	_	3	punct	_	LTranslit="|SpaceAfter=No|Translit="
 2	ती	तो	PRON	_	Case=Nom|Deixis=Remt|Gender=Fem|Number=Sing|Person=3|PronType=Dem	3	nsubj	_	LTranslit=to|Translit=tī
-3	म्हणाली	म्हणणे	VERB	_	Aspect=Perf|Gender=Fem|Number=Sing|Person=3|VerbForm=Fin	0	root	_	LTranslit=mhaṇaṇe|SpaceAfter=No|Translit=mhaṇālī
+3	म्हणाली	म्हणणे	VERB	_	Aspect=Perf|Gender=Fem|Mood=Ind|Number=Sing|Person=3|VerbForm=Fin	0	root	_	LTranslit=mhaṇaṇe|SpaceAfter=No|Translit=mhaṇālī
 4	,	,	PUNCT	_	_	7	punct	_	LTranslit=,|Translit=,
 5	'	'	PUNCT	_	_	7	punct	_	LTranslit='|SpaceAfter=No|Translit='
 6	त्यांना	तो	PRON	_	Case=Dat|Deixis=Remt|Gender=Masc|Number=Plur|Person=3|PronType=Dem	7	obj	_	LTranslit=to|Translit=tyāṁnā
@@ -274,16 +274,16 @@
 1	आणखी	आणखी	CCONJ	_	_	4	advmod	_	LTranslit=āṇakhī|Translit=āṇakhī
 2	आई	आई	NOUN	_	Case=Nom|Gender=Fem|Number=Sing	4	nsubj	_	LTranslit=āī|Translit=āī
 3	त्यांना	तो	PRON	_	Case=Dat|Deixis=Remt|Gender=Masc|Number=Plur|Person=3|PronType=Dem	4	obj	_	LTranslit=to|Translit=tyāṁnā
-4	म्हणाली	म्हणणे	VERB	_	Aspect=Perf|Gender=Fem|Number=Sing|Person=3|VerbForm=Fin	0	root	_	LTranslit=mhaṇaṇe|SpaceAfter=No|Translit=mhaṇālī
+4	म्हणाली	म्हणणे	VERB	_	Aspect=Perf|Gender=Fem|Mood=Ind|Number=Sing|Person=3|VerbForm=Fin	0	root	_	LTranslit=mhaṇaṇe|SpaceAfter=No|Translit=mhaṇālī
 5	,	,	PUNCT	_	_	10	punct	_	LTranslit=,|Translit=,
 6	'	'	PUNCT	_	_	10	punct	_	LTranslit='|SpaceAfter=No|Translit='
 7	पैसे	पैसा	NOUN	_	Case=Abs|Gender=Masc|Number=Plur	10	nsubj	_	LTranslit=paisā|Translit=paise
 8	काय	काय	PRON	_	Case=Nom|PronType=Int	7	discourse	_	LTranslit=kāya|SpaceAfter=No|Translit=kāya
 9	,	,	PUNCT	_	_	7	punct	_	LTranslit=,|Translit=,
 10	आज	आज	ADV	_	_	4	parataxis	_	LTranslit=āja|Translit=āja
-11	आहेत	असणे	AUX	_	Number=Plur|Person=3|Polarity=Pos|Tense=Pres|VerbForm=Fin	10	cop	_	LTranslit=asaṇe|Translit=āheta
+11	आहेत	असणे	AUX	_	Mood=Ind|Number=Plur|Person=3|Polarity=Pos|Tense=Pres|VerbForm=Fin	10	cop	_	LTranslit=asaṇe|Translit=āheta
 12	उद्या	उद्या	ADV	_	_	10	conj	_	LTranslit=udyā|Translit=udyā
-13	नाहीत	असणे	AUX	_	Number=Plur|Person=3|Polarity=Neg|VerbForm=Fin	12	cop	_	LTranslit=asaṇe|SpaceAfter=No|Translit=nāhīta
+13	नाहीत	असणे	AUX	_	Mood=Ind|Number=Plur|Person=3|Polarity=Neg|VerbForm=Fin	12	cop	_	LTranslit=asaṇe|SpaceAfter=No|Translit=nāhīta
 14	,	,	PUNCT	_	_	16	punct	_	LTranslit=,|Translit=,
 15	जमीन	जमीन	NOUN	_	Case=Nom|Gender=Fem|Number=Sing	16	nsubj	_	LTranslit=jamīna|Translit=jamīna
 16	कायमची	कायमचा	ADJ	_	Case=Nom|Gender=Fem|Number=Sing	10	parataxis	_	LTranslit=kāyamacā|Translit=kāyamacī
@@ -305,7 +305,7 @@
 # text = शहाणी आहे तुझी आई!
 # translit = śahāṇī āhe tujhī āī!
 1	शहाणी	शहाणा	ADJ	_	Case=Nom|Gender=Fem|Number=Sing	0	root	_	LTranslit=śahāṇā|Translit=śahāṇī
-2	आहे	असणे	AUX	_	Number=Sing|Person=3|Polarity=Pos|Tense=Pres|VerbForm=Fin	1	cop	_	LTranslit=asaṇe|Translit=āhe
+2	आहे	असणे	AUX	_	Mood=Ind|Number=Sing|Person=3|Polarity=Pos|Tense=Pres|VerbForm=Fin	1	cop	_	LTranslit=asaṇe|Translit=āhe
 3-4	तुझी	_	_	_	_	_	_	_	Translit=tujhī
 3	तुझ	तू	PRON	_	Number=Sing|Person=2|PronType=Prs	5	nmod:poss	_	LTranslit=tū|Translit=tujha
 4	ची	चा	ADP	_	Gender=Fem|Number=Sing	3	case	_	LTranslit=cā|Translit=cī
@@ -320,7 +320,7 @@
 2	मुली	मुलगी	NOUN	_	Case=Abs|Gender=Fem|Number=Sing	5	obl	_	LTranslit=mulagī|Translit=mulī
 3	बरोबर	बरोबर	ADP	_	_	2	case	_	LTranslit=barobara|Translit=barobara
 4	घरी	घरी	ADV	_	_	5	obl	_	LTranslit=gharī|Translit=gharī
-5	आला	येणे	VERB	_	Aspect=Perf|Gender=Masc|Number=Sing|Person=3|VerbForm=Fin	0	root	_	LTranslit=yeṇe|SpaceAfter=No|Translit=ālā
+5	आला	येणे	VERB	_	Aspect=Perf|Gender=Masc|Mood=Ind|Number=Sing|Person=3|VerbForm=Fin	0	root	_	LTranslit=yeṇe|SpaceAfter=No|Translit=ālā
 6	.	.	PUNCT	_	_	5	punct	_	LTranslit=.|Translit=.
 
 # sent_id = 419
@@ -328,8 +328,8 @@
 # translit = sāvakāra nighūna gelā hotā.
 1	सावकार	सावकार	NOUN	_	Case=Nom|Gender=Masc|Number=Sing	2	nsubj	_	LTranslit=sāvakāra|Translit=sāvakāra
 2	निघून	निघने	VERB	_	Aspect=Perf|VerbForm=Conv	0	root	_	LTranslit=nighane|Translit=nighūna
-3	गेला	जाणे	VERB	_	Aspect=Perf|Gender=Masc|Number=Sing|Person=3|VerbForm=Fin	2	compound:svc	_	LTranslit=jāṇe|Translit=gelā
-4	होता	असणे	AUX	_	Gender=Masc|Number=Sing|Person=3|Polarity=Pos|Tense=Past|VerbForm=Fin	2	aux	_	LTranslit=asaṇe|SpaceAfter=No|Translit=hotā
+3	गेला	जाणे	VERB	_	Aspect=Perf|Gender=Masc|Mood=Ind|Number=Sing|Person=3|VerbForm=Fin	2	compound:svc	_	LTranslit=jāṇe|Translit=gelā
+4	होता	असणे	AUX	_	Gender=Masc|Mood=Ind|Number=Sing|Person=3|Polarity=Pos|Tense=Past|VerbForm=Fin	2	aux	_	LTranslit=asaṇe|SpaceAfter=No|Translit=hotā
 5	.	.	PUNCT	_	_	2	punct	_	LTranslit=.|Translit=.
 
 # sent_id = 420
@@ -344,7 +344,7 @@
 6-7	कानावर	_	_	_	_	_	_	_	Translit=kānāvara
 6	काना	कान	NOUN	_	Case=Abs|Gender=Masc|Number=Sing	8	obl	_	LTranslit=kāna|Translit=kānā
 7	वर	वर	ADP	_	_	6	case	_	LTranslit=vara|Translit=vara
-8	घातली	घालणे	VERB	_	Aspect=Perf|Gender=Fem|Number=Sing|Person=3|VerbForm=Fin	0	root	_	LTranslit=ghālaṇe|SpaceAfter=No|Translit=ghātalī
+8	घातली	घालणे	VERB	_	Aspect=Perf|Gender=Fem|Mood=Ind|Number=Sing|Person=3|VerbForm=Fin	0	root	_	LTranslit=ghālaṇe|SpaceAfter=No|Translit=ghātalī
 9	.	.	PUNCT	_	_	8	punct	_	LTranslit=.|Translit=.
 
 # sent_id = 421
@@ -352,7 +352,7 @@
 # translit = "sāpa āhe to melā!
 1	"	"	PUNCT	_	_	2	punct	_	LTranslit="|SpaceAfter=No|Translit="
 2	साप	साप	NOUN	_	Case=Nom|Gender=Masc|Number=Sing	0	root	_	LTranslit=sāpa|Translit=sāpa
-3	आहे	असणे	AUX	_	Number=Sing|Person=3|Polarity=Pos|Tense=Pres|VerbForm=Fin	2	cop	_	LTranslit=asaṇe|Translit=āhe
+3	आहे	असणे	AUX	_	Mood=Ind|Number=Sing|Person=3|Polarity=Pos|Tense=Pres|VerbForm=Fin	2	cop	_	LTranslit=asaṇe|Translit=āhe
 4	तो	तो	DET	_	Deixis=Remt|Gender=Masc|Number=Sing|PronType=Dem	5	det	_	LTranslit=to|Translit=to
 5	मेला	मेला	NOUN	_	Case=Nom|Gender=Masc|Number=Sing	2	nsubj	_	LTranslit=melā|SpaceAfter=No|Translit=melā
 6	!	!	PUNCT	_	_	2	punct	_	LTranslit=!|Translit=!
@@ -367,14 +367,14 @@
 4	चा	चा	ADP	_	Gender=Masc|Number=Sing	3	case	_	LTranslit=cā|Translit=cā
 5	सत्यानाश	सत्यानाश	NOUN	_	Case=Acc|Gender=Masc|Number=Sing	6	obj	_	LTranslit=satyānāśa|Translit=satyānāśa
 6-7	केल्यावाचून	_	_	_	_	_	_	_	Translit=kelyāvācūna
-6	केल्या	करणे	VERB	_	Aspect=Perf|Case=Abs|VerbForm=Fin	8	advcl	_	LTranslit=karaṇe|Translit=kelyā
+6	केल्या	करणे	VERB	_	Aspect=Perf|Case=Abs|Mood=Ind|VerbForm=Fin	8	advcl	_	LTranslit=karaṇe|Translit=kelyā
 7	वाचून	वाचून	ADP	_	_	6	case	_	LTranslit=vācūna|Translit=vācūna
-8	राहणार	रहाणे	VERB	_	Aspect=Prosp|VerbForm=Fin	0	root	_	LTranslit=rahāṇe|Translit=rāhaṇāra
-9	नाही	असणे	AUX	_	Number=Sing|Person=3|Polarity=Neg|VerbForm=Fin	8	cop	_	LTranslit=asaṇe|SpaceAfter=No|Translit=nāhī
+8	राहणार	रहाणे	VERB	_	Aspect=Prosp|Mood=Ind|VerbForm=Fin	0	root	_	LTranslit=rahāṇe|Translit=rāhaṇāra
+9	नाही	असणे	AUX	_	Mood=Ind|Number=Sing|Person=3|Polarity=Neg|VerbForm=Fin	8	cop	_	LTranslit=asaṇe|SpaceAfter=No|Translit=nāhī
 10	!	!	PUNCT	_	_	8	punct	_	LTranslit=!|SpaceAfter=No|Translit=!
 11	"	"	PUNCT	_	_	8	punct	_	LTranslit="|Translit="
 12	तो	तो	PRON	_	Case=Nom|Deixis=Remt|Gender=Masc|Number=Sing|Person=3|PronType=Dem	13	nsubj	_	LTranslit=to|Translit=to
-13	म्हणाला	म्हणणे	VERB	_	Aspect=Perf|Gender=Masc|Number=Sing|Person=3|VerbForm=Fin	8	parataxis	_	LTranslit=mhaṇaṇe|SpaceAfter=No|Translit=mhaṇālā
+13	म्हणाला	म्हणणे	VERB	_	Aspect=Perf|Gender=Masc|Mood=Ind|Number=Sing|Person=3|VerbForm=Fin	8	parataxis	_	LTranslit=mhaṇaṇe|SpaceAfter=No|Translit=mhaṇālā
 14	.	.	PUNCT	_	_	13	punct	_	LTranslit=.|Translit=.
 
 # sent_id = 424
@@ -387,7 +387,7 @@
 3	च्या	चा	ADP	_	Case=Abs	2	case	_	LTranslit=cā|Translit=cyā
 4	बाबतीत	बाबत	NOUN	_	Case=Loc|Gender=Fem|Number=Sing	5	nmod	_	LTranslit=bābata|Translit=bābatīta
 5	देव	देव	NOUN	_	Case=Nom|Gender=Masc|Number=Sing	6	nsubj	_	LTranslit=deva|Translit=deva
-6	मेला	मरणे	VERB	_	Aspect=Perf|Gender=Masc|Number=Sing|Person=3|VerbForm=Fin	13	advcl	_	LTranslit=maraṇe|SpaceAfter=No|Translit=melā
+6	मेला	मरणे	VERB	_	Aspect=Perf|Gender=Masc|Mood=Ind|Number=Sing|Person=3|VerbForm=Fin	13	advcl	_	LTranslit=maraṇe|SpaceAfter=No|Translit=melā
 7	,	,	PUNCT	_	_	8	punct	_	LTranslit=,|Translit=,
 8	तसा	तसा	SCONJ	_	_	6	mark	_	LTranslit=tasā|Translit=tasā
 9-10	आपल्या	_	_	_	_	_	_	_	Translit=āpalyā
@@ -406,13 +406,13 @@
 1	"	"	PUNCT	_	_	9	punct	_	LTranslit="|SpaceAfter=No|Translit="
 2	त्यांनी	तो	PRON	_	Case=Erg|Deixis=Remt|Gender=Masc|Number=Plur|Person=3|PronType=Dem	4	nsubj	_	LTranslit=to|Translit=tyāṁnī
 3	हिंमत	हिंमत	NOUN	_	Case=Acc|Gender=Fem|Number=Sing	4	obj	_	LTranslit=hiṁmata|Translit=hiṁmata
-4	सोडली	सोडणे	VERB	_	Aspect=Perf|Gender=Fem|Number=Sing|Person=3|VerbForm=Fin	9	advcl	_	LTranslit=soḍaṇe|Translit=soḍalī
+4	सोडली	सोडणे	VERB	_	Aspect=Perf|Gender=Fem|Mood=Ind|Number=Sing|Person=3|VerbForm=Fin	9	advcl	_	LTranslit=soḍaṇe|Translit=soḍalī
 5	म्हणून	म्हणून	SCONJ	_	_	4	mark	_	LTranslit=mhaṇūna|Translit=mhaṇūna
 6-7	त्यांचा	_	_	_	_	_	_	_	Translit=tyāṁcā
 6	त्यां	तो	PRON	_	Deixis=Remt|Gender=Masc|Number=Plur|Person=3|PronType=Dem	8	nmod:poss	_	LTranslit=to|Translit=tyāṁ
 7	चा	चा	ADP	_	Gender=Masc|Number=Sing	6	case	_	LTranslit=cā|Translit=cā
 8	देव	देव	NOUN	_	Case=Nom|Gender=Masc|Number=Sing	9	nsubj	_	LTranslit=deva|Translit=deva
-9	मेला	मरणे	VERB	_	Aspect=Perf|Gender=Masc|Number=Sing|Person=3|VerbForm=Fin	0	root	_	LTranslit=maraṇe|SpaceAfter=No|Translit=melā
+9	मेला	मरणे	VERB	_	Aspect=Perf|Gender=Masc|Mood=Ind|Number=Sing|Person=3|VerbForm=Fin	0	root	_	LTranslit=maraṇe|SpaceAfter=No|Translit=melā
 10	!	!	PUNCT	_	_	9	punct	_	LTranslit=!|SpaceAfter=No|Translit=!
 11	"	"	PUNCT	_	_	9	punct	_	LTranslit="|Translit="
 
@@ -424,19 +424,19 @@
 2	सत्या	सत्य	NOUN	_	Case=Abs|Gender=Masc|Number=Sing	5	obl	_	LTranslit=satya|Translit=satyā
 3	साठी	साठी	ADP	_	_	2	case	_	LTranslit=sāṭhī|Translit=sāṭhī
 4	उभा	उभा	ADJ	_	Case=Nom|Gender=Masc|Number=Sing	5	compound:lvc	_	LTranslit=ubhā|Translit=ubhā
-5	राहतो	रहाणे	VERB	_	Aspect=Imp|Gender=Masc|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	acl:relcl	_	LTranslit=rahāṇe|Translit=rāhato
+5	राहतो	रहाणे	VERB	_	Aspect=Imp|Gender=Masc|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	acl:relcl	_	LTranslit=rahāṇe|Translit=rāhato
 6-7	त्याचा	_	_	_	_	_	_	_	Translit=tyācā
 6	त्या	तो	PRON	_	Deixis=Remt|Gender=Masc|Number=Sing|Person=3|PronType=Dem	8	nmod:poss	_	LTranslit=to|Translit=tyā
 7	चा	चा	ADP	_	Gender=Masc|Number=Sing	6	case	_	LTranslit=cā|Translit=cā
 8	देव	देव	NOUN	_	Case=Nom|Gender=Masc|Number=Sing	9	nsubj	_	LTranslit=deva|Translit=deva
 9	मरत	मरणे	VERB	_	Aspect=Imp|VerbForm=Part	0	root	_	LTranslit=maraṇe|Translit=marata
-10	नाही	असणे	AUX	_	Number=Sing|Person=3|Polarity=Neg|VerbForm=Fin	9	aux	_	LTranslit=asaṇe|SpaceAfter=No|Translit=nāhī
+10	नाही	असणे	AUX	_	Mood=Ind|Number=Sing|Person=3|Polarity=Neg|VerbForm=Fin	9	aux	_	LTranslit=asaṇe|SpaceAfter=No|Translit=nāhī
 11	.	.	PUNCT	_	_	9	punct	_	LTranslit=.|Translit=.
 
 # sent_id = 427
 # text = समजलीस?
 # translit = samajalīsa?
-1	समजलीस	समजणे	VERB	_	Aspect=Perf|Gender=Fem|Number=Sing|Person=2|VerbForm=Fin	0	root	_	LTranslit=samajaṇe|SpaceAfter=No|Translit=samajalīsa
+1	समजलीस	समजणे	VERB	_	Aspect=Perf|Gender=Fem|Mood=Ind|Number=Sing|Person=2|VerbForm=Fin	0	root	_	LTranslit=samajaṇe|SpaceAfter=No|Translit=samajalīsa
 2	?	?	PUNCT	_	_	1	punct	_	LTranslit=?|Translit=?
 
 # sent_id = 428
@@ -444,7 +444,7 @@
 # translit = kāhī divasa gele.
 1	काही	काही	ADJ	_	Case=Nom	2	amod	_	LTranslit=kāhī|Translit=kāhī
 2	दिवस	दिवस	NOUN	_	Case=Nom|Gender=Masc|Number=Plur	3	nsubj	_	LTranslit=divasa|Translit=divasa
-3	गेले	जाणे	VERB	_	Aspect=Perf|Gender=Masc|Number=Plur|Person=3|VerbForm=Fin	0	root	_	LTranslit=jāṇe|SpaceAfter=No|Translit=gele
+3	गेले	जाणे	VERB	_	Aspect=Perf|Gender=Masc|Mood=Ind|Number=Plur|Person=3|VerbForm=Fin	0	root	_	LTranslit=jāṇe|SpaceAfter=No|Translit=gele
 4	.	.	PUNCT	_	_	3	punct	_	LTranslit=.|Translit=.
 
 # sent_id = 429
@@ -453,7 +453,7 @@
 1	केशवचंद्राने	केशवचंद्र	PROPN	_	Case=Erg|Gender=Masc|Number=Sing	4	nsubj	_	LTranslit=keśavacaṁdra|Translit=keśavacaṁdrāne
 2	न्यायालयात	न्यायालय	NOUN	_	Case=Loc|Gender=Masc|Number=Sing	4	obl	_	LTranslit=nyāyālaya|Translit=nyāyālayāta
 3	फिर्याद	फिर्याद	NOUN	_	Case=Acc|Gender=Fem|Number=Sing	4	obj	_	LTranslit=phiryāda|Translit=phiryāda
-4	केली	करणे	VERB	_	Aspect=Perf|Gender=Fem|Number=Sing|Person=3|VerbForm=Fin	0	root	_	LTranslit=karaṇe|SpaceAfter=No|Translit=kelī
+4	केली	करणे	VERB	_	Aspect=Perf|Gender=Fem|Mood=Ind|Number=Sing|Person=3|VerbForm=Fin	0	root	_	LTranslit=karaṇe|SpaceAfter=No|Translit=kelī
 5	.	.	PUNCT	_	_	4	punct	_	LTranslit=.|Translit=.
 
 # sent_id = 430
@@ -468,7 +468,7 @@
 6-7	आपली	_	_	_	_	_	_	_	Translit=āpalī
 6	आपल	मी	PRON	_	Clusivity=In|Number=Plur|Person=1|PronType=Prs	4	nmod:poss	_	LTranslit=mī|Translit=āpala
 7	ची	चा	ADP	_	Gender=Fem|Number=Sing	6	case	_	LTranslit=cā|Translit=cī
-8	आहे	असणे	AUX	_	Number=Sing|Person=3|Polarity=Pos|Tense=Pres|VerbForm=Fin	4	cop	_	LTranslit=asaṇe|SpaceAfter=No|Translit=āhe
+8	आहे	असणे	AUX	_	Mood=Ind|Number=Sing|Person=3|Polarity=Pos|Tense=Pres|VerbForm=Fin	4	cop	_	LTranslit=asaṇe|SpaceAfter=No|Translit=āhe
 9	.	.	PUNCT	_	_	4	punct	_	LTranslit=.|Translit=.
 
 # sent_id = 431
@@ -476,15 +476,15 @@
 # translit = june kāgadapatra sāpaḍale āheta tyāvarūna he siddha hota āhe, vagaire tyāce mhaṇaṇe.
 1	जुने	जुना	ADJ	_	Case=Nom|Gender=Masc|Number=Plur	2	amod	_	LTranslit=junā|Translit=june
 2	कागदपत्र	कागदपत्र	NOUN	_	Case=Nom|Gender=Masc|Number=Plur	5	dislocated	_	LTranslit=kāgadapatra|Translit=kāgadapatra
-3	सापडले	सापडणे	VERB	_	Aspect=Perf|Gender=Masc|Number=Plur|Person=3|VerbForm=Fin	2	acl:relcl	_	LTranslit=sāpaḍaṇe|Translit=sāpaḍale
-4	आहेत	असणे	AUX	_	Number=Plur|Person=3|Polarity=Pos|Tense=Pres|VerbForm=Fin	3	cop	_	LTranslit=asaṇe|Translit=āheta
+3	सापडले	सापडणे	VERB	_	Aspect=Perf|Gender=Masc|Mood=Ind|Number=Plur|Person=3|VerbForm=Fin	2	acl:relcl	_	LTranslit=sāpaḍaṇe|Translit=sāpaḍale
+4	आहेत	असणे	AUX	_	Mood=Ind|Number=Plur|Person=3|Polarity=Pos|Tense=Pres|VerbForm=Fin	3	cop	_	LTranslit=asaṇe|Translit=āheta
 5-6	त्यावरून	_	_	_	_	_	_	_	Translit=tyāvarūna
 5	त्या	तो	PRON	_	Case=Abs|Deixis=Remt|Gender=Neut|Number=Sing|Person=3|PronType=Dem	9	obl	_	LTranslit=to|Translit=tyā
 6	वरून	वरून	ADP	_	_	5	case	_	LTranslit=varūna|Translit=varūna
 7	हे	हा	PRON	_	Case=Nom|Deixis=Prox|Gender=Neut|Number=Sing|Person=3|PronType=Dem	9	nsubj	_	LTranslit=hā|Translit=he
 8	सिद्ध	सिद्ध	NOUN	_	Case=Nom|Gender=Masc|Number=Sing	9	compound:lvc	_	LTranslit=siddha|Translit=siddha
 9	होत	होणे	VERB	_	Aspect=Imp|VerbForm=Part	0	root	_	LTranslit=hoṇe|Translit=hota
-10	आहे	असणे	AUX	_	Number=Sing|Person=3|Polarity=Pos|Tense=Pres|VerbForm=Fin	9	cop	_	LTranslit=asaṇe|SpaceAfter=No|Translit=āhe
+10	आहे	असणे	AUX	_	Mood=Ind|Number=Sing|Person=3|Polarity=Pos|Tense=Pres|VerbForm=Fin	9	cop	_	LTranslit=asaṇe|SpaceAfter=No|Translit=āhe
 11	,	,	PUNCT	_	_	15	punct	_	LTranslit=,|Translit=,
 12	वगैरे	वगैरे	ADV	_	_	15	advmod	_	LTranslit=vagaire|Translit=vagaire
 13-14	त्याचे	_	_	_	_	_	_	_	Translit=tyāce
@@ -512,7 +512,7 @@
 2	कोण	कोण	PRON	_	Case=Nom|PronType=Int	4	nsubj	_	LTranslit=koṇa|Translit=koṇa
 3	वश	वश	ADJ	_	Case=Nom	4	compound:lvc	_	LTranslit=vaśa|Translit=vaśa
 4	होत	होणे	VERB	_	Aspect=Imp|VerbForm=Part	0	root	_	LTranslit=hoṇe|Translit=hota
-5	नाही	असणे	AUX	_	Number=Sing|Person=3|Polarity=Neg|VerbForm=Fin	4	aux	_	LTranslit=asaṇe|SpaceAfter=No|Translit=nāhī
+5	नाही	असणे	AUX	_	Mood=Ind|Number=Sing|Person=3|Polarity=Neg|VerbForm=Fin	4	aux	_	LTranslit=asaṇe|SpaceAfter=No|Translit=nāhī
 6	!	!	PUNCT	_	_	4	punct	_	LTranslit=!|Translit=!
 
 # sent_id = 434
@@ -521,7 +521,7 @@
 1	भीमाला	भीम	PROPN	_	Case=Dat|Gender=Masc|Number=Sing	3	nsubj:pass	_	LTranslit=bhīma|Translit=bhīmālā
 2	न्यायालयात	न्यायालय	NOUN	_	Case=Loc|Gender=Masc|Number=Sing	3	obl	_	LTranslit=nyāyālaya|Translit=nyāyālayāta
 3	बोलावण्यात	बोलावणे	VERB	_	Case=Loc|InfForm=Dict|VerbForm=Inf	0	root	_	LTranslit=bolāvaṇe|Translit=bolāvaṇyāta
-4	आले	येणे	AUX	_	Aspect=Perf|Gender=Neut|Number=Sing|Person=3|VerbForm=Fin	3	aux:pass	_	LTranslit=yeṇe|SpaceAfter=No|Translit=āle
+4	आले	येणे	AUX	_	Aspect=Perf|Gender=Neut|Mood=Ind|Number=Sing|Person=3|VerbForm=Fin	3	aux:pass	_	LTranslit=yeṇe|SpaceAfter=No|Translit=āle
 5	.	.	PUNCT	_	_	3	punct	_	LTranslit=.|Translit=.
 
 # sent_id = 435
@@ -535,8 +535,8 @@
 6	घेऊन	घेणे	VERB	_	Aspect=Perf|VerbForm=Conv	8	advcl	_	LTranslit=gheṇe|Translit=gheūna
 7	साक्षीदार	साक्षीदार	NOUN	_	Case=Acc|Gender=Masc|Number=Sing	8	obj	_	LTranslit=sākṣīdāra|Translit=sākṣīdāra
 8	म्हणून	म्हणणे	VERB	_	Aspect=Perf|VerbForm=Conv	9	xcomp	_	LTranslit=mhaṇaṇe|Translit=mhaṇūna
-9	आणले	आणणे	VERB	_	Aspect=Perf|Gender=Neut|Number=Sing|Person=3|VerbForm=Fin	0	root	_	LTranslit=āṇaṇe|Translit=āṇale
-10	होते	असणे	AUX	_	Gender=Neut|Number=Sing|Person=3|Polarity=Pos|Tense=Past|VerbForm=Fin	9	aux	_	LTranslit=asaṇe|SpaceAfter=No|Translit=hote
+9	आणले	आणणे	VERB	_	Aspect=Perf|Gender=Neut|Mood=Ind|Number=Sing|Person=3|VerbForm=Fin	0	root	_	LTranslit=āṇaṇe|Translit=āṇale
+10	होते	असणे	AUX	_	Gender=Neut|Mood=Ind|Number=Sing|Person=3|Polarity=Pos|Tense=Past|VerbForm=Fin	9	aux	_	LTranslit=asaṇe|SpaceAfter=No|Translit=hote
 11	.	.	PUNCT	_	_	9	punct	_	LTranslit=.|Translit=.
 
 # sent_id = 436
@@ -553,8 +553,8 @@
 7-8	कायदेपंडितही	_	_	_	_	_	_	_	Translit=kāyadepaṁḍitahī
 7	कायदेपंडित	कायदेपंडित	NOUN	_	Case=Acc|Gender=Masc|Number=Sing	9	obj	_	LTranslit=kāyadepaṁḍita|Translit=kāyadepaṁḍita
 8	ही	ही	PART	_	_	7	discourse	_	LTranslit=hī|Translit=hī
-9	आणला	आणणे	VERB	_	Aspect=Perf|Gender=Masc|Number=Sing|Person=3|VerbForm=Fin	0	root	_	LTranslit=āṇaṇe|Translit=āṇalā
-10	होता	असणे	AUX	_	Gender=Masc|Number=Sing|Person=3|Polarity=Pos|Tense=Past|VerbForm=Fin	9	aux	_	LTranslit=asaṇe|SpaceAfter=No|Translit=hotā
+9	आणला	आणणे	VERB	_	Aspect=Perf|Gender=Masc|Mood=Ind|Number=Sing|Person=3|VerbForm=Fin	0	root	_	LTranslit=āṇaṇe|Translit=āṇalā
+10	होता	असणे	AUX	_	Gender=Masc|Mood=Ind|Number=Sing|Person=3|Polarity=Pos|Tense=Past|VerbForm=Fin	9	aux	_	LTranslit=asaṇe|SpaceAfter=No|Translit=hotā
 11	.	.	PUNCT	_	_	10	punct	_	LTranslit=.|Translit=.
 
 # sent_id = 437
@@ -565,7 +565,7 @@
 2	ची	चा	ADP	_	Gender=Fem|Number=Sing	1	case	_	LTranslit=cā|Translit=cī
 3	बाजू	बाजू	NOUN	_	Case=Acc|Gender=Fem|Number=Sing	5	obj	_	LTranslit=bājū|Translit=bājū
 4	कोण	कोण	PRON	_	Case=Nom|PronType=Int	5	nsubj	_	LTranslit=koṇa|Translit=koṇa
-5	मांडणार	मांडणे	VERB	_	Aspect=Prosp|VerbForm=Fin	0	root	_	LTranslit=māṁḍaṇe|SpaceAfter=No|Translit=māṁḍaṇāra
+5	मांडणार	मांडणे	VERB	_	Aspect=Prosp|Mood=Ind|VerbForm=Fin	0	root	_	LTranslit=māṁḍaṇe|SpaceAfter=No|Translit=māṁḍaṇāra
 6	?	?	PUNCT	_	_	5	punct	_	LTranslit=?|Translit=?
 
 # sent_id = 438
@@ -576,7 +576,7 @@
 3-4	एवढेच	_	_	_	_	_	_	_	Translit=evaḍheca
 3	एवढे	एवढा	PRON	_	Number=Plur|Person=3|PronType=Dem	5	obj	_	LTranslit=evaḍhā|Translit=evaḍhe
 4	च	च	PART	_	_	3	discourse	_	LTranslit=ca|Translit=ca
-5	म्हणाला	म्हणणे	VERB	_	Aspect=Perf|Gender=Masc|Number=Sing|Person=3|VerbForm=Fin	0	root	_	LTranslit=mhaṇaṇe|SpaceAfter=No|Translit=mhaṇālā
+5	म्हणाला	म्हणणे	VERB	_	Aspect=Perf|Gender=Masc|Mood=Ind|Number=Sing|Person=3|VerbForm=Fin	0	root	_	LTranslit=mhaṇaṇe|SpaceAfter=No|Translit=mhaṇālā
 6	,	,	PUNCT	_	_	13	punct	_	LTranslit=,|Translit=,
 7	"	"	PUNCT	_	_	13	punct	_	LTranslit="|SpaceAfter=No|Translit="
 8	महाराज	महाराज	NOUN	_	Case=Nom|Gender=Masc|Number=Sing	13	vocative	_	LTranslit=mahārāja|SpaceAfter=No|Translit=mahārāja
@@ -584,14 +584,14 @@
 10	देवाधर्माला	देवाधर्म	NOUN	_	Case=Dat|Gender=Masc|Number=Sing	11	obj	_	LTranslit=devādharma|Translit=devādharmālā
 11	स्मरून	स्मरणे	VERB	_	Aspect=Perf|VerbForm=Conv	13	advcl	_	LTranslit=smaraṇe|Translit=smarūna
 12	मी	मी	PRON	_	Case=Nom|Number=Sing|Person=1|PronType=Prs	13	nsubj	_	LTranslit=mī|Translit=mī
-13	सांगतो	सांगणे	VERB	_	Aspect=Imp|Gender=Masc|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	5	parataxis	_	LTranslit=sāṁgaṇe|Translit=sāṁgato
+13	सांगतो	सांगणे	VERB	_	Aspect=Imp|Gender=Masc|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	5	parataxis	_	LTranslit=sāṁgaṇe|Translit=sāṁgato
 14	की	की	SCONJ	_	_	8	mark	_	LTranslit=kī|Translit=kī
 15	ही	हा	PRON	_	Case=Nom|Deixis=Prox|Gender=Fem|Number=Sing|Person=3|PronType=Dem	18	nsubj	_	LTranslit=hā|Translit=hī
 16-17	माझी	_	_	_	_	_	_	_	Translit=mājhī
 16	माझ	मी	PRON	_	Number=Sing|Person=1|PronType=Prs	18	nmod:poss	_	LTranslit=mī|Translit=mājha
 17	ची	चा	ADP	_	Gender=Fem|Number=Sing	16	case	_	LTranslit=cā|Translit=cī
 18	जमीन	जमीन	NOUN	_	Case=Nom|Gender=Fem|Number=Sing	13	ccomp	_	LTranslit=jamīna|Translit=jamīna
-19	आहे	असणे	AUX	_	Number=Sing|Person=3|Polarity=Pos|Tense=Pres|VerbForm=Fin	18	aux	_	LTranslit=asaṇe|SpaceAfter=No|Translit=āhe
+19	आहे	असणे	AUX	_	Mood=Ind|Number=Sing|Person=3|Polarity=Pos|Tense=Pres|VerbForm=Fin	18	aux	_	LTranslit=asaṇe|SpaceAfter=No|Translit=āhe
 20	.	.	PUNCT	_	_	18	punct	_	LTranslit=.|Translit=.
 
 # sent_id = 439
@@ -602,8 +602,8 @@
 2	पासून	पासून	ADP	_	_	1	case	_	LTranslit=pāsūna|Translit=pāsūna
 3	ही	हा	PRON	_	Case=Nom|Deixis=Prox|Gender=Fem|Number=Sing|Person=3|PronType=Dem	5	nsubj	_	LTranslit=hā|Translit=hī
 4	चालत	चालणे	VERB	_	Aspect=Imp|VerbForm=Part	5	advcl	_	LTranslit=cālaṇe|Translit=cālata
-5	आली	येणे	VERB	_	Aspect=Perf|Gender=Fem|Number=Sing|Person=3|VerbForm=Fin	0	root	_	LTranslit=yeṇe|Translit=ālī
-6	आहे	असणे	AUX	_	Number=Sing|Person=3|Polarity=Pos|Tense=Pres|VerbForm=Fin	5	aux	_	LTranslit=asaṇe|SpaceAfter=No|Translit=āhe
+5	आली	येणे	VERB	_	Aspect=Perf|Gender=Fem|Mood=Ind|Number=Sing|Person=3|VerbForm=Fin	0	root	_	LTranslit=yeṇe|Translit=ālī
+6	आहे	असणे	AUX	_	Mood=Ind|Number=Sing|Person=3|Polarity=Pos|Tense=Pres|VerbForm=Fin	5	aux	_	LTranslit=asaṇe|SpaceAfter=No|Translit=āhe
 7	.	.	PUNCT	_	_	5	punct	_	LTranslit=.|Translit=.
 
 # sent_id = 440
@@ -611,7 +611,7 @@
 # translit = sāvakārālā baghavata nāhī.
 1	सावकाराला	सावकार	NOUN	_	Case=Dat|Gender=Masc|Number=Sing	2	nsubj	_	LTranslit=sāvakāra|Translit=sāvakārālā
 2	बघवत	बघणे	VERB	_	Aspect=Imp|VerbForm=Part|Voice=Cau	0	root	_	LTranslit=baghaṇe|Translit=baghavata
-3	नाही	असणे	AUX	_	Number=Sing|Person=3|Polarity=Neg|VerbForm=Fin	2	aux	_	LTranslit=asaṇe|SpaceAfter=No|Translit=nāhī
+3	नाही	असणे	AUX	_	Mood=Ind|Number=Sing|Person=3|Polarity=Neg|VerbForm=Fin	2	aux	_	LTranslit=asaṇe|SpaceAfter=No|Translit=nāhī
 4	.	.	PUNCT	_	_	2	punct	_	LTranslit=.|Translit=.
 
 # sent_id = 441
@@ -621,8 +621,8 @@
 2	रुपये	रुपय	NOUN	_	Case=Acc|Gender=Neut|Number=Plur	3	obj	_	LTranslit=rupaya|Translit=rupaye
 3	द्यायला	देणे	VERB	_	VerbForm=Sup	5	ccomp	_	LTranslit=deṇe|Translit=dyāyalā
 4	तयार	तयार	ADV	_	_	5	compound:lvc	_	LTranslit=tayāra|Translit=tayāra
-5	झाला	होणे	VERB	_	Aspect=Perf|Gender=Masc|Number=Sing|Person=3|VerbForm=Fin	0	root	_	LTranslit=hoṇe|Translit=jhālā
-6	होता	असणे	AUX	_	Gender=Masc|Number=Sing|Person=3|Polarity=Pos|Tense=Past|VerbForm=Fin	5	aux	_	LTranslit=asaṇe|Translit=hotā
+5	झाला	होणे	VERB	_	Aspect=Perf|Gender=Masc|Mood=Ind|Number=Sing|Person=3|VerbForm=Fin	0	root	_	LTranslit=hoṇe|Translit=jhālā
+6	होता	असणे	AUX	_	Gender=Masc|Mood=Ind|Number=Sing|Person=3|Polarity=Pos|Tense=Past|VerbForm=Fin	5	aux	_	LTranslit=asaṇe|Translit=hotā
 7	.	.	PUNCT	_	_	5	punct	_	LTranslit=.|SpaceAfter=No|Translit=.
 8	"	"	PUNCT	_	_	5	punct	_	LTranslit="|Translit="
 
