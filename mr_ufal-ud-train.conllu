@@ -188,7 +188,7 @@
 1	आपण	आपण	PRON	_	Case=Nom|PronType=Prs	4	nsubj	_	LTranslit=āpaṇa|Translit=āpaṇa
 2	आता	आता	ADV	_	_	4	advmod	_	LTranslit=ātā|Translit=ātā
 3	शहाणे	शहाणा	ADJ	_	Case=Nom|Gender=Masc|Number=Plur	4	xcomp	_	LTranslit=śahāṇā|Translit=śahāṇe
-4	झालोत	झालोत	VERB	_	Aspect=Perf|Mood=Ind|Number=Plur|Person=1|VerbForm=Fin	6	ccomp	_	LTranslit=jhālota|Translit=jhālota
+4	झालोत	होणे	VERB	_	Aspect=Perf|Mood=Ind|Number=Plur|Person=1|VerbForm=Fin	6	ccomp	_	LTranslit=hoṇe|Translit=jhālota
 5	असे	असे	ADV	_	_	4	mark	_	LTranslit=ase|Translit=ase
 6	वाटेल	वाटणे	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Fut|VerbForm=Fin	9	advcl	_	LTranslit=vāṭaṇe|Translit=vāṭela
 7	तेव्हा	तेव्हा	ADV	_	_	6	mark	_	LTranslit=tevhā|Translit=tevhā
